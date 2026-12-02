@@ -1,0 +1,1431 @@
+<?xml version="1.0" encoding="utf-8"?><?xml-stylesheet type='text/xsl' href='STIG_unclass.xsl'?><Benchmark xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:cpe="http://cpe.mitre.org/language/2.0" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:dsig="http://www.w3.org/2000/09/xmldsig#" xsi:schemaLocation="http://checklists.nist.gov/xccdf/1.1 http://nvd.nist.gov/schema/xccdf-1.1.4.xsd http://cpe.mitre.org/dictionary/2.0 http://cpe.mitre.org/files/cpe-dictionary_2.1.xsd" id="Citrix_NetScaler_NDM" xml:lang="en" xmlns="http://checklists.nist.gov/xccdf/1.1"><status date="2026-11-17">accepted</status><title>Citrix NetScaler NDM Security Technical Implementation Guide</title><description>This Security Technical Implementation Guide is published as a tool to improve the security of Department of War (DoW) information systems. The requirements are derived from the National Institute of Standards and Technology (NIST) 800-53 and related documents. Comments or proposed revisions to this document should be sent via email to the following address: disa.stig_spt@mail.mil.
+</description><notice id="terms-of-use" xml:lang="en"></notice><front-matter xml:lang="en"></front-matter><rear-matter xml:lang="en"></rear-matter><reference href="https://cyber.mil"><dc:publisher>DISA</dc:publisher><dc:source>STIG.DOD.MIL</dc:source></reference><plain-text id="release-info">Release: 1 Benchmark Date: 06 Nov 2026</plain-text><plain-text id="generator">3.5.2</plain-text><plain-text id="conventionsVersion">1.10.0</plain-text><version>1</version><Profile id="MAC-1_Classified"><title>I - Mission Critical Classified</title><description>&lt;ProfileDescription&gt;&lt;/ProfileDescription&gt;</description><select idref="V-289181" selected="true" /><select idref="V-289182" selected="true" /><select idref="V-289183" selected="true" /><select idref="V-289184" selected="true" /><select idref="V-289185" selected="true" /><select idref="V-289186" selected="true" /><select idref="V-289187" selected="true" /><select idref="V-289188" selected="true" /><select idref="V-289189" selected="true" /><select idref="V-289190" selected="true" /><select idref="V-289191" selected="true" /><select idref="V-289192" selected="true" /><select idref="V-289193" selected="true" /><select idref="V-289194" selected="true" /><select idref="V-289195" selected="true" /><select idref="V-289196" selected="true" /><select idref="V-289197" selected="true" /><select idref="V-289198" selected="true" /><select idref="V-289199" selected="true" /><select idref="V-289200" selected="true" /><select idref="V-289201" selected="true" /><select idref="V-289202" selected="true" /><select idref="V-289203" selected="true" /><select idref="V-289204" selected="true" /><select idref="V-289205" selected="true" /><select idref="V-289206" selected="true" /><select idref="V-289207" selected="true" /><select idref="V-289208" selected="true" /><select idref="V-289209" selected="true" /><select idref="V-289210" selected="true" /><select idref="V-289212" selected="true" /><select idref="V-289213" selected="true" /><select idref="V-289214" selected="true" /><select idref="V-289215" selected="true" /><select idref="V-289216" selected="true" /><select idref="V-289224" selected="true" /><select idref="V-290253" selected="true" /></Profile><Profile id="MAC-1_Public"><title>I - Mission Critical Public</title><description>&lt;ProfileDescription&gt;&lt;/ProfileDescription&gt;</description><select idref="V-289181" selected="true" /><select idref="V-289182" selected="true" /><select idref="V-289183" selected="true" /><select idref="V-289184" selected="true" /><select idref="V-289185" selected="true" /><select idref="V-289186" selected="true" /><select idref="V-289187" selected="true" /><select idref="V-289188" selected="true" /><select idref="V-289189" selected="true" /><select idref="V-289190" selected="true" /><select idref="V-289191" selected="true" /><select idref="V-289192" selected="true" /><select idref="V-289193" selected="true" /><select idref="V-289194" selected="true" /><select idref="V-289195" selected="true" /><select idref="V-289196" selected="true" /><select idref="V-289197" selected="true" /><select idref="V-289198" selected="true" /><select idref="V-289199" selected="true" /><select idref="V-289200" selected="true" /><select idref="V-289201" selected="true" /><select idref="V-289202" selected="true" /><select idref="V-289203" selected="true" /><select idref="V-289204" selected="true" /><select idref="V-289205" selected="true" /><select idref="V-289206" selected="true" /><select idref="V-289207" selected="true" /><select idref="V-289208" selected="true" /><select idref="V-289209" selected="true" /><select idref="V-289210" selected="true" /><select idref="V-289212" selected="true" /><select idref="V-289213" selected="true" /><select idref="V-289214" selected="true" /><select idref="V-289215" selected="true" /><select idref="V-289216" selected="true" /><select idref="V-289224" selected="true" /><select idref="V-290253" selected="true" /></Profile><Profile id="MAC-1_Sensitive"><title>I - Mission Critical Sensitive</title><description>&lt;ProfileDescription&gt;&lt;/ProfileDescription&gt;</description><select idref="V-289181" selected="true" /><select idref="V-289182" selected="true" /><select idref="V-289183" selected="true" /><select idref="V-289184" selected="true" /><select idref="V-289185" selected="true" /><select idref="V-289186" selected="true" /><select idref="V-289187" selected="true" /><select idref="V-289188" selected="true" /><select idref="V-289189" selected="true" /><select idref="V-289190" selected="true" /><select idref="V-289191" selected="true" /><select idref="V-289192" selected="true" /><select idref="V-289193" selected="true" /><select idref="V-289194" selected="true" /><select idref="V-289195" selected="true" /><select idref="V-289196" selected="true" /><select idref="V-289197" selected="true" /><select idref="V-289198" selected="true" /><select idref="V-289199" selected="true" /><select idref="V-289200" selected="true" /><select idref="V-289201" selected="true" /><select idref="V-289202" selected="true" /><select idref="V-289203" selected="true" /><select idref="V-289204" selected="true" /><select idref="V-289205" selected="true" /><select idref="V-289206" selected="true" /><select idref="V-289207" selected="true" /><select idref="V-289208" selected="true" /><select idref="V-289209" selected="true" /><select idref="V-289210" selected="true" /><select idref="V-289212" selected="true" /><select idref="V-289213" selected="true" /><select idref="V-289214" selected="true" /><select idref="V-289215" selected="true" /><select idref="V-289216" selected="true" /><select idref="V-289224" selected="true" /><select idref="V-290253" selected="true" /></Profile><Profile id="MAC-2_Classified"><title>II - Mission Support Classified</title><description>&lt;ProfileDescription&gt;&lt;/ProfileDescription&gt;</description><select idref="V-289181" selected="true" /><select idref="V-289182" selected="true" /><select idref="V-289183" selected="true" /><select idref="V-289184" selected="true" /><select idref="V-289185" selected="true" /><select idref="V-289186" selected="true" /><select idref="V-289187" selected="true" /><select idref="V-289188" selected="true" /><select idref="V-289189" selected="true" /><select idref="V-289190" selected="true" /><select idref="V-289191" selected="true" /><select idref="V-289192" selected="true" /><select idref="V-289193" selected="true" /><select idref="V-289194" selected="true" /><select idref="V-289195" selected="true" /><select idref="V-289196" selected="true" /><select idref="V-289197" selected="true" /><select idref="V-289198" selected="true" /><select idref="V-289199" selected="true" /><select idref="V-289200" selected="true" /><select idref="V-289201" selected="true" /><select idref="V-289202" selected="true" /><select idref="V-289203" selected="true" /><select idref="V-289204" selected="true" /><select idref="V-289205" selected="true" /><select idref="V-289206" selected="true" /><select idref="V-289207" selected="true" /><select idref="V-289208" selected="true" /><select idref="V-289209" selected="true" /><select idref="V-289210" selected="true" /><select idref="V-289212" selected="true" /><select idref="V-289213" selected="true" /><select idref="V-289214" selected="true" /><select idref="V-289215" selected="true" /><select idref="V-289216" selected="true" /><select idref="V-289224" selected="true" /><select idref="V-290253" selected="true" /></Profile><Profile id="MAC-2_Public"><title>II - Mission Support Public</title><description>&lt;ProfileDescription&gt;&lt;/ProfileDescription&gt;</description><select idref="V-289181" selected="true" /><select idref="V-289182" selected="true" /><select idref="V-289183" selected="true" /><select idref="V-289184" selected="true" /><select idref="V-289185" selected="true" /><select idref="V-289186" selected="true" /><select idref="V-289187" selected="true" /><select idref="V-289188" selected="true" /><select idref="V-289189" selected="true" /><select idref="V-289190" selected="true" /><select idref="V-289191" selected="true" /><select idref="V-289192" selected="true" /><select idref="V-289193" selected="true" /><select idref="V-289194" selected="true" /><select idref="V-289195" selected="true" /><select idref="V-289196" selected="true" /><select idref="V-289197" selected="true" /><select idref="V-289198" selected="true" /><select idref="V-289199" selected="true" /><select idref="V-289200" selected="true" /><select idref="V-289201" selected="true" /><select idref="V-289202" selected="true" /><select idref="V-289203" selected="true" /><select idref="V-289204" selected="true" /><select idref="V-289205" selected="true" /><select idref="V-289206" selected="true" /><select idref="V-289207" selected="true" /><select idref="V-289208" selected="true" /><select idref="V-289209" selected="true" /><select idref="V-289210" selected="true" /><select idref="V-289212" selected="true" /><select idref="V-289213" selected="true" /><select idref="V-289214" selected="true" /><select idref="V-289215" selected="true" /><select idref="V-289216" selected="true" /><select idref="V-289224" selected="true" /><select idref="V-290253" selected="true" /></Profile><Profile id="MAC-2_Sensitive"><title>II - Mission Support Sensitive</title><description>&lt;ProfileDescription&gt;&lt;/ProfileDescription&gt;</description><select idref="V-289181" selected="true" /><select idref="V-289182" selected="true" /><select idref="V-289183" selected="true" /><select idref="V-289184" selected="true" /><select idref="V-289185" selected="true" /><select idref="V-289186" selected="true" /><select idref="V-289187" selected="true" /><select idref="V-289188" selected="true" /><select idref="V-289189" selected="true" /><select idref="V-289190" selected="true" /><select idref="V-289191" selected="true" /><select idref="V-289192" selected="true" /><select idref="V-289193" selected="true" /><select idref="V-289194" selected="true" /><select idref="V-289195" selected="true" /><select idref="V-289196" selected="true" /><select idref="V-289197" selected="true" /><select idref="V-289198" selected="true" /><select idref="V-289199" selected="true" /><select idref="V-289200" selected="true" /><select idref="V-289201" selected="true" /><select idref="V-289202" selected="true" /><select idref="V-289203" selected="true" /><select idref="V-289204" selected="true" /><select idref="V-289205" selected="true" /><select idref="V-289206" selected="true" /><select idref="V-289207" selected="true" /><select idref="V-289208" selected="true" /><select idref="V-289209" selected="true" /><select idref="V-289210" selected="true" /><select idref="V-289212" selected="true" /><select idref="V-289213" selected="true" /><select idref="V-289214" selected="true" /><select idref="V-289215" selected="true" /><select idref="V-289216" selected="true" /><select idref="V-289224" selected="true" /><select idref="V-290253" selected="true" /></Profile><Profile id="MAC-3_Classified"><title>III - Administrative Classified</title><description>&lt;ProfileDescription&gt;&lt;/ProfileDescription&gt;</description><select idref="V-289181" selected="true" /><select idref="V-289182" selected="true" /><select idref="V-289183" selected="true" /><select idref="V-289184" selected="true" /><select idref="V-289185" selected="true" /><select idref="V-289186" selected="true" /><select idref="V-289187" selected="true" /><select idref="V-289188" selected="true" /><select idref="V-289189" selected="true" /><select idref="V-289190" selected="true" /><select idref="V-289191" selected="true" /><select idref="V-289192" selected="true" /><select idref="V-289193" selected="true" /><select idref="V-289194" selected="true" /><select idref="V-289195" selected="true" /><select idref="V-289196" selected="true" /><select idref="V-289197" selected="true" /><select idref="V-289198" selected="true" /><select idref="V-289199" selected="true" /><select idref="V-289200" selected="true" /><select idref="V-289201" selected="true" /><select idref="V-289202" selected="true" /><select idref="V-289203" selected="true" /><select idref="V-289204" selected="true" /><select idref="V-289205" selected="true" /><select idref="V-289206" selected="true" /><select idref="V-289207" selected="true" /><select idref="V-289208" selected="true" /><select idref="V-289209" selected="true" /><select idref="V-289210" selected="true" /><select idref="V-289212" selected="true" /><select idref="V-289213" selected="true" /><select idref="V-289214" selected="true" /><select idref="V-289215" selected="true" /><select idref="V-289216" selected="true" /><select idref="V-289224" selected="true" /><select idref="V-290253" selected="true" /></Profile><Profile id="MAC-3_Public"><title>III - Administrative Public</title><description>&lt;ProfileDescription&gt;&lt;/ProfileDescription&gt;</description><select idref="V-289181" selected="true" /><select idref="V-289182" selected="true" /><select idref="V-289183" selected="true" /><select idref="V-289184" selected="true" /><select idref="V-289185" selected="true" /><select idref="V-289186" selected="true" /><select idref="V-289187" selected="true" /><select idref="V-289188" selected="true" /><select idref="V-289189" selected="true" /><select idref="V-289190" selected="true" /><select idref="V-289191" selected="true" /><select idref="V-289192" selected="true" /><select idref="V-289193" selected="true" /><select idref="V-289194" selected="true" /><select idref="V-289195" selected="true" /><select idref="V-289196" selected="true" /><select idref="V-289197" selected="true" /><select idref="V-289198" selected="true" /><select idref="V-289199" selected="true" /><select idref="V-289200" selected="true" /><select idref="V-289201" selected="true" /><select idref="V-289202" selected="true" /><select idref="V-289203" selected="true" /><select idref="V-289204" selected="true" /><select idref="V-289205" selected="true" /><select idref="V-289206" selected="true" /><select idref="V-289207" selected="true" /><select idref="V-289208" selected="true" /><select idref="V-289209" selected="true" /><select idref="V-289210" selected="true" /><select idref="V-289212" selected="true" /><select idref="V-289213" selected="true" /><select idref="V-289214" selected="true" /><select idref="V-289215" selected="true" /><select idref="V-289216" selected="true" /><select idref="V-289224" selected="true" /><select idref="V-290253" selected="true" /></Profile><Profile id="MAC-3_Sensitive"><title>III - Administrative Sensitive</title><description>&lt;ProfileDescription&gt;&lt;/ProfileDescription&gt;</description><select idref="V-289181" selected="true" /><select idref="V-289182" selected="true" /><select idref="V-289183" selected="true" /><select idref="V-289184" selected="true" /><select idref="V-289185" selected="true" /><select idref="V-289186" selected="true" /><select idref="V-289187" selected="true" /><select idref="V-289188" selected="true" /><select idref="V-289189" selected="true" /><select idref="V-289190" selected="true" /><select idref="V-289191" selected="true" /><select idref="V-289192" selected="true" /><select idref="V-289193" selected="true" /><select idref="V-289194" selected="true" /><select idref="V-289195" selected="true" /><select idref="V-289196" selected="true" /><select idref="V-289197" selected="true" /><select idref="V-289198" selected="true" /><select idref="V-289199" selected="true" /><select idref="V-289200" selected="true" /><select idref="V-289201" selected="true" /><select idref="V-289202" selected="true" /><select idref="V-289203" selected="true" /><select idref="V-289204" selected="true" /><select idref="V-289205" selected="true" /><select idref="V-289206" selected="true" /><select idref="V-289207" selected="true" /><select idref="V-289208" selected="true" /><select idref="V-289209" selected="true" /><select idref="V-289210" selected="true" /><select idref="V-289212" selected="true" /><select idref="V-289213" selected="true" /><select idref="V-289214" selected="true" /><select idref="V-289215" selected="true" /><select idref="V-289216" selected="true" /><select idref="V-289224" selected="true" /><select idref="V-290253" selected="true" /></Profile><Group id="V-289181"><title>SRG-APP-000860-NDM-000250</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-289181r1318312_rule" weight="10.0" severity="medium"><version>CTNS-ND-000760</version><title>The NetScaler appliance must be configured to allow user selection of long passwords and passphrases, including spaces and all printable characters for password-based authentication.</title><description>&lt;VulnDiscussion&gt;Password-based authentication applies to passwords regardless of whether they are used in single-factor or multifactor authentication (MFA). Long passwords or passphrases are preferable over shorter passwords. Enforced composition rules provide marginal security benefits while decreasing usability. However, organizations may choose to establish certain rules for password generation (e.g., minimum character length for long passwords) under certain circumstances and can enforce this requirement in IA-5(1)(h). Account recovery can occur, for example, in situations when a password is forgotten. Cryptographically protected passwords include salted one-way cryptographic hashes of passwords. The list of commonly used, compromised, or expected passwords includes passwords obtained from previous breach corpuses, dictionary words, and repetitive or sequential characters. The list includes context-specific words, such as the name of the service, username, and derivatives thereof.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Citrix NetScaler NDM STIG</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Citrix NetScaler NDM STIG</dc:subject><dc:identifier>5780</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-004064</ident><fixtext fixref="F-93776r1318311_fix">Configure the NetScaler appliance to allow user selection of long passwords and passphrases, including spaces and all printable characters.
+
+Method 1: GUI Configuration
+1. Log in to the NetScaler GUI.
+2. Navigate to System &gt;&gt; Settings and select "Change Global System Settings".
+3. From the "Strong Password" drop-down menu, select "Enable All".
+4. In the "Min Password Length" field, enter "15".
+5. Select "OK".
+6. Save the running configuration.
+
+Method 2: CLI Configuration
+1. Log in to the NetScaler CLI.
+2. Run the following command to enable strong passwords and set the minimum length:
+   set system parameter -strongPassword ENABLEALL -minPasswordLen 15
+3. Run the following command to save the configuration:
+   save ns config</fixtext><fix id="F-93776r1318311_fix" /><check system="C-93871r1318310_chk"><check-content-ref href="Citrix_NetScaler_NDM_STIG_STIG.xml" name="M" /><check-content>Verify the NetScaler appliance is configured to allow user selection of long passwords and passphrases, including spaces and all printable characters.
+
+Method 1: GUI Verification
+1. Log in to the NetScaler GUI.
+2. Navigate to System &gt;&gt; Settings and select "Change Global System Settings".
+3. Verify the "Strong Password" parameter is set to "Enable Local" or "Enable All".
+4. Verify the "Min Password Length" parameter is set to "15" or greater.
+
+Method 2: CLI Verification
+1. Log in to the NetScaler CLI.
+2. Run the following command:
+   show system parameter
+3. Verify the "Strongpassword" parameter is set to "enablelocal" or "enableall".
+4. Verify the "Minpasswordlen" parameter is set to 15 or greater.
+
+If strong passwords are not enabled, or if the minimum length is less than 15, this is a finding.</check-content></check></Rule></Group><Group id="V-289182"><title>SRG-APP-000033-NDM-000212</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-289182r1318315_rule" weight="10.0" severity="high"><version>CTNS-ND-000100</version><title>The NetScaler appliance must be configured to assign appropriate roles or access levels to authenticated administrative users.</title><description>&lt;VulnDiscussion&gt;Successful identification and authentication must not automatically give an entity full access to a network device or security domain. The lack of authorization-based access control could result in the immediate compromise and unauthorized access to sensitive information. All DoW systems must be properly configured to incorporate access control methods that do not rely solely on authentication for authorized access.
+
+Authorization is the process of determining whether an entity, once authenticated, is permitted to access a specific asset or set of resources. Information systems use access control policies and enforcement mechanisms to implement this requirement. Authorization procedures and controls must be implemented to ensure each authenticated entity also has a validated and current authorization.
+
+NetScaler ADC contains built-in security groups and enables operators to create custom security groups with custom permissions. For example, an information system security manager (ISSM) may require read-only access to audit the network device. Operators may create an audit security group, define permissions and access levels for members of the group, and then assign the ISSM's user persona to the audit security group. This is still considered privileged access, but the ISSM's security group is more restrictive than the network administrator's security group.
+
+NetScaler ADC allows the administrator to create mappings that link target security groups from the directory service to the appropriate security groups or access levels on the network device. Once these mappings are configured, authorizations can happen dynamically, based on each user's directory service group membership.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Citrix NetScaler NDM STIG</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Citrix NetScaler NDM STIG</dc:subject><dc:identifier>5780</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000213</ident><fixtext fixref="F-93777r1318314_fix">Configure the NetScaler appliance to assign appropriate roles to administrative users by binding restrictive command policies to groups.
+
+Note: This procedure uses LDAP as the primary example. The principle applies to other protocols such as RADIUS and TACACS+, though the specific commands and attribute names may differ.
+
+Method 1: GUI Configuration
+1. Log in to the NetScaler GUI.
+2. For external authentication, create the LDAP Action:
+   a. Navigate to Security &gt;&gt; AAA - Application Traffic &gt;&gt; Policies &gt;&gt; Authentication &gt;&gt; Advanced Policies &gt;&gt; Actions &gt;&gt; LDAP and select "Add".
+   b. Configure the action to point to the external directory server and set the "Group Attribute" to "memberOf".
+   c. Select "Create".
+3. Create the System Group and bind the Command Policy:
+   a. Navigate to System &gt;&gt; User Administration &gt;&gt; Groups and select "Add".
+   b. Enter a "Group Name" that exactly matches the group name in the external directory (or create a local group name).
+   c. Bind a restrictive Command Policy (e.g., "readonly") to the group.
+   d. Select "Create".
+4. For local users, bind the local user to the group:
+   a. Navigate to System &gt;&gt; User Administration &gt;&gt; Users.
+   b. Edit the target local user.
+   c. Under "System Groups", bind the user to the restricted group.
+5. Bind the Authentication Policy Globally:
+   a. Navigate to Security &gt;&gt; AAA - Application Traffic &gt;&gt; Policies &gt;&gt; Authentication &gt;&gt; Advanced Policies &gt;&gt; Authentication Policies and select "Global Bindings".
+   b. Bind the policy that uses the LDAP action, ensuring it is assigned a unique priority number.
+6. Save the running configuration.
+  
+Method 2: CLI Configuration  
+1. Log in to the NetScaler CLI.
+2. For external groups, run the following command to create the LDAP action with group extraction:
+   add authentication ldapAction &lt;Action_Name&gt; -serverIP &lt;DC_IP&gt; -groupAttrName memberOf
+3. Run the following command to create the system group:
+   add system group &lt;group_name&gt;
+4. Run the following command to bind the restrictive command policy, using a unique priority number:
+   bind system group &lt;group_name&gt; -policyName &lt;command_policy_name&gt; &lt;unique_priority_number&gt;
+5. For local users, run the following command to bind the user to the group:
+   bind system user &lt;local_user_name&gt; -groupName &lt;group_name&gt;
+6. Run the following command to bind the authentication policy for management globally, using a unique priority number:
+   bind system global -policyName &lt;policy_name&gt; -priority &lt;unique_priority_number&gt;
+7. Run the following command to save the configuration:
+   save ns config</fixtext><fix id="F-93777r1318314_fix" /><check system="C-93872r1318313_chk"><check-content-ref href="Citrix_NetScaler_NDM_STIG_STIG.xml" name="M" /><check-content>Verify the NetScaler appliance assigns appropriate roles to authenticated administrative users.
+
+This can be verified by checking the configuration for either external group extraction or local group policy bindings.
+
+Method 1: GUI Verification
+1. Log in to the NetScaler GUI.
+2. To verify external group extraction, navigate to Security &gt;&gt; AAA - Application Traffic &gt;&gt; Policies &gt;&gt; Authentication &gt;&gt; Advanced Policies &gt;&gt; Actions &gt;&gt; LDAP.
+3. Edit the active Lightweight Directory Access Protocol (LDAP) action and verify the "Group Attribute" field is populated (e.g., memberOf).
+4. Navigate to System &gt;&gt; User Administration &gt;&gt; Groups.
+5. Select a group that maps to an external directory group (or a local user group) and select "Edit".
+6. Verify a restrictive, least-privilege Command Policy is bound.
+7. To verify local group bindings, navigate to System &gt;&gt; User Administration &gt;&gt; Users, select a nonprivileged local user, and select "Edit".
+8. Under "System Groups", verify the user is bound to a group with a restrictive policy.
+
+Method 2: CLI Verification
+1. Log in to the NetScaler CLI.
+2. To verify external group extraction, run the following command:
+   show authentication ldapAction &lt;action_name&gt;
+3. Verify the "Group Attribute" is set.
+4. To verify local user group bindings, run the following command:
+   show system user &lt;local_username&gt;
+5. Note the "Group Name".
+6. Run the following command using the group name identified in the previous step:
+   show system group &lt;group_name&gt;
+7. Verify the "Command Policy Name" is a restrictive policy.
+
+If an appropriate Role-Based Access Control (RBAC) policy is not applied via either an external or local group, this is a finding.</check-content></check></Rule></Group><Group id="V-289183"><title>SRG-APP-000153-NDM-000249</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-289183r1318318_rule" weight="10.0" severity="medium"><version>CTNS-ND-000350</version><title>The NetScaler appliance must be configured to authenticate each administrator prior to authorizing privileges based on assignment of group or role.</title><description>&lt;VulnDiscussion&gt;To ensure individual accountability and prevent unauthorized access, administrators must be individually identified and authenticated. 
+
+Individual accountability mandates that each administrator is uniquely identified. A group authenticator is a shared account or some other form of authentication that allows multiple unique individuals to access the network device using a single account. 
+
+If a device allows or provides for group authenticators, it must first individually authenticate administrators prior to implementing group authenticator functionality. 
+
+Some devices may not have the need to provide a group authenticator; this is considered a matter of device design. In those instances where the device design includes the use of a group authenticator, this requirement will apply. This requirement applies to accounts created and managed on or by the network device.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Citrix NetScaler NDM STIG</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Citrix NetScaler NDM STIG</dc:subject><dc:identifier>5780</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-004045</ident><fixtext fixref="F-93778r1318317_fix">Configure the NetScaler appliance to authenticate each administrator prior to authorizing privileges.
+
+This is accomplished by ensuring an approved external authentication mechanism is configured and bound globally.
+
+Method 1: GUI Configuration
+1. Log in to the NetScaler GUI.
+2. Navigate to System &gt;&gt; Authentication &gt;&gt; Advanced Policies &gt;&gt; Authentication Policies and select "Global Bindings".
+3. Select "Add Binding" and bind the policy that directs authentication to the approved external server (e.g., LDAP, RADIUS).
+4. Save the running configuration.
+
+Method 2: CLI Configuration
+1. Log in to the NetScaler CLI.
+2. Run the following command to bind the authentication policy globally:
+   bind system global -policyName &lt;auth_policy_name&gt; -priority 100
+3. Run the following command to save the configuration:
+   save ns config</fixtext><fix id="F-93778r1318317_fix" /><check system="C-93873r1318316_chk"><check-content-ref href="Citrix_NetScaler_NDM_STIG_STIG.xml" name="M" /><check-content>Verify the NetScaler appliance is configured to authenticate each administrator prior to authorizing privileges.
+
+This requirement is met by verifying that no access is granted before authentication and that an approved authentication policy is bound.
+
+Method 1: GUI Verification
+1. Open a new private browser window and navigate to the NetScaler management login page.
+2. Verify that no system configuration or data is visible before successful authentication.
+3. Log in to the NetScaler GUI as a privileged administrator.
+4. Navigate to System &gt;&gt; Authentication &gt;&gt; Advanced Policies &gt;&gt; Authentication Policies and select the "Global Bindings" tab.
+5. Verify that a policy directing authentication to an approved external server is bound globally.
+
+Method 2: CLI Verification
+1. Initiate a new SSH connection to the NetScaler.
+2. Verify that no commands can be executed before successful authentication.
+3. Log in to the NetScaler CLI as a privileged administrator.
+4. Run the following command to view globally bound authentication policies:
+   show system global
+5. Verify a policy directing authentication to an approved external server is bound under "Global authentication policies".
+
+If the appliance grants access without authentication, or if an approved authentication policy is not bound globally, this is a finding.</check-content></check></Rule></Group><Group id="V-289184"><title>SRG-APP-000395-NDM-000310</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-289184r1318321_rule" weight="10.0" severity="medium"><version>CTNS-ND-000600</version><title>The NetScaler appliance must be configured to authenticate SNMP messages using a FIPS-validated Keyed-Hash Message Authentication Code (HMAC).</title><description>&lt;VulnDiscussion&gt;Without authenticating devices, unidentified or unknown devices may be introduced, thereby facilitating malicious activity. Bidirectional authentication provides stronger safeguards to validate the identity of other devices for connections that are of greater risk.
+
+A local connection is any connection with a device communicating without the use of a network. A network connection is any connection with a device that communicates through a network (e.g., local area or wide area network, internet). A remote connection is any connection with a device communicating through an external network (e.g., the internet).
+
+Because of the challenges of applying this requirement on a large scale, organizations are encouraged to only apply the requirement to those limited number (and type) of devices that truly need to support this capability.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Citrix NetScaler NDM STIG</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Citrix NetScaler NDM STIG</dc:subject><dc:identifier>5780</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-001967</ident><fixtext fixref="F-93779r1318320_fix">Configure the NetScaler appliance to authenticate SNMP messages using a FIPS-validated HMAC via SNMPv3.
+
+Method 1: GUI Configuration
+1. Log in to the NetScaler GUI.
+2. Navigate to System &gt;&gt; SNMP &gt;&gt; Views and select "Add".
+3. Provide a name, set the "Subtree" to "1", and select "Create".
+4. Navigate to System &gt;&gt; SNMP &gt;&gt; Groups and select "Add".
+5. Provide a name, set the "Security Level" to "authPriv", select the View name created in Step 3, and select "Create".
+6. Navigate to System &gt;&gt; SNMP &gt;&gt; Users and select "Add".
+7. Provide a name and select the Group name created in Step 5. 
+8. Set "Authentication Type" to "SHA" and "Privacy Type" to "AES", provide strong passwords, and select "Create".
+9. Save the running configuration.
+
+Method 2: CLI Configuration
+1. Log in to the NetScaler CLI.
+2. Run the following command to create the SNMP View:
+   add snmp view &lt;View_Name&gt; 1
+3. Run the following command to create the SNMP Group:
+   add snmp group &lt;Group_Name&gt; authPriv -readViewName &lt;View_Name&gt;
+4. Run the following command to create the SNMP User:
+   add snmp user &lt;User_Name&gt; &lt;Group_Name&gt; -authType SHA -authPasswd &lt;auth_password&gt; -privType AES -privPasswd &lt;priv_password&gt;
+5. Run the following command to save the configuration:
+   save ns config</fixtext><fix id="F-93779r1318320_fix" /><check system="C-93874r1318319_chk"><check-content-ref href="Citrix_NetScaler_NDM_STIG_STIG.xml" name="M" /><check-content>Verify the NetScaler appliance is configured to authenticate SNMP messages using a FIPS-validated Keyed-HMAC.
+
+Method 1: GUI Verification
+1. Log in to the NetScaler GUI.
+2. Navigate to System &gt;&gt; Diagnostics and select "Command Line Interface".
+3. Run the following command and verify the output explicitly states "FipsStatus: System is operating in FIPS mode":
+   show system fipsStatus
+4. Navigate to System &gt;&gt; SNMP &gt;&gt; Groups.
+5. Verify a group is configured with "Security Level" set to "authPriv".
+6. Navigate to System &gt;&gt; SNMP &gt;&gt; Users.
+7. Verify the active SNMP user is in the "authPriv" group and has "Authentication Type" set to "SHA" and "Privacy Type" set to "AES".
+
+Method 2: CLI Verification
+1. Log in to the NetScaler CLI.
+2. Run the following command to verify FIPS mode:
+   show system fipsStatus
+3. Verify the output explicitly states "FipsStatus: System is operating in FIPS mode".
+4. Run the following command to verify the SNMP Group:
+   show snmp group
+5. Verify a group exists with "Security Level: authPriv".
+6. Run the following command to verify the SNMP User:
+   show snmp user &lt;username&gt;
+7. Verify the output displays "AuthType: SHA" and "PrivType: AES".
+
+If the appliance is not in FIPS mode, or if SNMPv3 is not configured with "authPriv" using SHA and AES, this is a finding.</check-content></check></Rule></Group><Group id="V-289185"><title>SRG-APP-000925-NDM-000330</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-289185r1318324_rule" weight="10.0" severity="medium"><version>CTNS-ND-000810</version><title>The NetScaler appliance must be configured to compare the internal system clocks on an organization-defined frequency with an organization-defined authoritative time source.</title><description>&lt;VulnDiscussion&gt;Synchronization of internal system clocks with an authoritative source provides uniformity of time stamps for systems with multiple system clocks and systems connected over a network.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Citrix NetScaler NDM STIG</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Citrix NetScaler NDM STIG</dc:subject><dc:identifier>5780</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-004923</ident><fixtext fixref="F-93780r1318323_fix">Configure the NetScaler appliance to compare its internal clock with an authoritative time source at an organization-defined frequency.
+
+Method 1: GUI Configuration
+1. Log in to the NetScaler GUI.
+2. Navigate to System &gt;&gt; NTP Servers.
+3. Select the configured NTP server and select "Edit".
+4. Configure the "Minimum Poll Interval" and "Maximum Poll Interval" to meet organizational requirements.
+5. Select "OK".
+6. Save the running configuration.
+
+Method 2: CLI Configuration
+1. Log in to the NetScaler CLI.
+2. Run the following command to set the intervals for an existing server (use the "add ntp server" command if creating a new server):
+   set ntp server &lt;NTP_Server_IP&gt; -minpoll &lt;min_val&gt; -maxpoll &lt;max_val&gt;
+3. Run the following command to save the configuration:
+   save ns config</fixtext><fix id="F-93780r1318323_fix" /><check system="C-93875r1318322_chk"><check-content-ref href="Citrix_NetScaler_NDM_STIG_STIG.xml" name="M" /><check-content>Verify the NetScaler appliance is configured to compare its internal clock with an authoritative time source at an organization-defined frequency.
+
+Method 1: GUI Verification
+1. Log in to the NetScaler GUI.
+2. Navigate to System &gt;&gt; NTP Servers.
+3. Select the active Network Time Protocol (NTP) server and select "Edit".
+4. Verify the "Minimum Poll Interval" and "Maximum Poll Interval" are configured to meet organizational requirements.
+
+Method 2: CLI Verification
+1. Log in to the NetScaler CLI.
+2. Run the following command:
+   show ntp server
+3. Verify the "Min Poll" and "Max Poll" intervals match organizational requirements.
+
+If the NTP poll intervals do not meet organizational requirements, this is a finding.</check-content></check></Rule></Group><Group id="V-289186"><title>SRG-APP-000065-NDM-000214</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-289186r1318560_rule" weight="10.0" severity="medium"><version>CTNS-ND-000120</version><title>The NetScaler appliance must be configured to enforce the limit of three consecutive invalid logon attempts by the same user, after which time it must block any login attempt for 15 minutes or greater.</title><description>&lt;VulnDiscussion&gt;By limiting the number of failed login attempts, the risk of unauthorized system access via user password guessing, otherwise known as brute-forcing, is reduced.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Citrix NetScaler NDM STIG</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Citrix NetScaler NDM STIG</dc:subject><dc:identifier>5780</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000044</ident><fixtext fixref="F-93781r1318326_fix">Configure the NetScaler appliance to enforce account lockout after three consecutive invalid logon attempts.
+
+Method 1: GUI Configuration
+1. Log in to the NetScaler GUI.
+2. Navigate to Security &gt;&gt; AAA - Application Traffic.
+3. Under "Authentication Settings", select "Change authentication AAA settings".
+4. Enter "3" in the "Max Login Attempts" field.
+5. Enter "15" in the "Failed Login Timeout" field.
+6. Select "OK".
+7. Save the running configuration.
+
+Method 2: CLI Configuration
+1. Log in to the NetScaler CLI.
+2. Run the following command to configure the lockout parameters:
+   set aaa parameter -maxLoginAttempts 3 -failedLoginTimeout 15
+3. Run the following command to save the configuration:
+   save ns config</fixtext><fix id="F-93781r1318326_fix" /><check system="C-93876r1318559_chk"><check-content-ref href="Citrix_NetScaler_NDM_STIG_STIG.xml" name="M" /><check-content>Verify the NetScaler appliance is configured to enforce a limit of three consecutive invalid logon attempts, after which it blocks login attempts for a minimum of 15 minutes.
+
+Method 1: GUI Verification
+1. Log in to the NetScaler GUI.
+2. Navigate to Security &gt;&gt; AAA - Application Traffic.
+3. Under "Authentication Settings", select "Change authentication AAA settings".
+4. Verify the "Max Login Attempts" parameter is set to "3" or less.
+5. Verify the "Failed Login Timeout" parameter is set to "15" or greater.
+
+Method 2: CLI Verification
+1. Log in to the NetScaler CLI.
+2. Run the following command:
+   show aaa parameter  
+3. Verify the output displays "Max Login Attempts" as "3" (or less) and "Failed Login Timeout" as "15" (or greater).
+
+If the "Max Login Attempts" parameter is greater than "3" or set to "0", or if the "Failed Login Timeout" parameter is less than "15", this is a finding.</check-content></check></Rule></Group><Group id="V-289187"><title>SRG-APP-000875-NDM-000280</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-289187r1318588_rule" weight="10.0" severity="medium"><version>CTNS-ND-000770</version><title>The NetScaler appliance must be configured to implement a local cache of revocation data to support path discovery and validation for public key-based authentication.</title><description>&lt;VulnDiscussion&gt;Public key cryptography is a valid authentication mechanism for individuals, machines, and devices. For Public Key Infrastructure (PKI) solutions, status information for certification paths includes certificate revocation lists or certificate status protocol responses. For Personal Identity Verification (PIV) cards, certificate validation involves the construction and verification of a certification path to the Common Policy Root trust anchor, which includes certificate policy processing. Implementing a local cache of revocation data to support path discovery and validation also supports system availability in situations where organizations are unable to access revocation information via the network.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Citrix NetScaler NDM STIG</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Citrix NetScaler NDM STIG</dc:subject><dc:identifier>5780</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-004068</ident><fixtext fixref="F-93782r1318329_fix">Configure a cached OCSP responder and enforce revocation checking.
+
+Method 1: GUI Configuration
+1. Log in to the NetScaler GUI.
+2. Navigate to Traffic Management &gt;&gt; SSL &gt;&gt; OCSP Responder and select "Add".
+3. Enter a Name and the URL for the DoW OCSP service (e.g., http://ocsp.disa.mil).
+4. Select the "Cache" checkbox and select "Create".
+5. Navigate to Security &gt;&gt; AAA - Application Traffic &gt;&gt; Virtual Servers.
+6. Select the administrative AAA vServer and select "Edit".
+7. In the "Certificates" section, select "CA Certificate".
+8. Select "Add Binding".
+9. On the "CA Certificate Binding" page, select the DoW CA Certificate.
+10. From the "CRL and OCSP Check" drop-down menu, select "OCSP Mandatory".
+11. Select "Bind".
+12. Save the running configuration.
+
+Method 2: CLI Configuration
+1. Log in to the NetScaler CLI.
+2. Run the following command to create the OCSP responder with caching:
+   add ssl ocspResponder &lt;Responder_Name&gt; -url &lt;OCSP_URL&gt; -cache ENABLED
+3. Run the following command to enforce the OCSP check on the AAA vServer's CA binding:
+   bind ssl vserver &lt;vserver_name&gt; -certkeyName &lt;DoW_CA_Cert&gt; -CA -ocspCheck Mandatory
+4. Run the following command to save the configuration:
+   save ns config</fixtext><fix id="F-93782r1318329_fix" /><check system="C-93877r1318587_chk"><check-content-ref href="Citrix_NetScaler_NDM_STIG_STIG.xml" name="M" /><check-content>Verify the NetScaler appliance is configured to use a cached Online Certificate Status Protocol (OCSP) responder to validate certificates for PKI-based authentication.
+
+Method 1: GUI Verification
+1. Log in to the NetScaler GUI.
+2. Navigate to Traffic Management &gt;&gt; SSL &gt;&gt; OCSP Responder.
+3. Verify an OCSP responder for the DoW is configured. Select it and select "Edit".
+4. Verify the "Cache" checkbox is selected.
+5. Navigate to Security &gt;&gt; AAA - Application Traffic &gt;&gt; Virtual Servers.
+6. Select the administrative AAA vServer and select "Edit".
+7. In the "Certificates" section, select "CA Certificate".
+8. Verify that for the bound DoW Certificate Authority (CA) certificate, the "CRL and OCSP Check" column is set to "OCSP Mandatory".
+
+Method 2: CLI Verification
+1. Log in to the NetScaler CLI.
+2. Run the following command to verify the OCSP responder is cached:
+   show ssl ocspResponder &lt;responder_name&gt;
+3. Verify "Caching" is set to "ENABLED".
+4. Run the following command to verify OCSP enforcement on the active virtual server:
+   show ssl vserver &lt;vserver_name&gt;
+5. Verify in the CA bindings that "OCSP Check" is set to "Mandatory".
+
+If OCSP caching is not configured and enforced, this is a finding.</check-content></check></Rule></Group><Group id="V-289188"><title>SRG-APP-000357-NDM-000293</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-289188r1318333_rule" weight="10.0" severity="medium"><version>CTNS-ND-000550</version><title>The NetScaler appliance must be configured to off-load audit logs in real time to a centralized log server for storage and alerting.</title><description>&lt;VulnDiscussion&gt;To ensure network devices have a sufficient storage capacity in which to write the audit logs, they need to be able to allocate audit record storage capacity. The task of allocating audit record storage capacity is usually performed during initial device setup if it is modifiable. 
+
+The value for the organization-defined audit record storage requirement will depend on the amount of storage available on the network device, the anticipated volume of logs, the frequency of transfer from the network device to centralized log servers, and other factors.
+
+Satisfies: SRG-APP-000357-NDM-000293, SRG-APP-000515-NDM-000325, SRG-APP-000098-NDM-000228&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Citrix NetScaler NDM STIG</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Citrix NetScaler NDM STIG</dc:subject><dc:identifier>5780</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-001849</ident><ident system="http://cyber.mil/cci">CCI-001851</ident><ident system="http://cyber.mil/cci">CCI-000133</ident><fixtext fixref="F-93783r1318332_fix">Configure the NetScaler appliance to log administrator commands and authorization events and forward them to a central log server for alerting.
+
+Method 1: GUI Configuration
+1. Log in to the NetScaler GUI.
+2. Navigate to System &gt;&gt; Auditing &gt;&gt; Syslog and select the "Servers" tab.
+3. Select "Add".
+4. Configure the "Name", "Server IP", and set "Log Levels" to "Custom", selecting all levels except "Debug" (ensure Emergency, Alert, Critical, Error, Warning, Notice, and Informational are selected). 
+5. Select "Create".
+6. Select the "Policies" tab and select "Add".
+7. Provide a name, select the server action created in the previous step, and set the expression to "true" (ensure "Advanced Policy" is the selected expression type). Select "Create".
+8. From the "Select Action" drop-down menu, select "Advanced Policy Global Bindings".
+9. Select "Add Binding", select the policy, and assign a unique priority (e.g., 100). Select "Bind".
+10. Save the running configuration.
+
+Method 2: CLI Configuration
+1. Log in to the NetScaler CLI.
+2. Run the following command to create the syslog action with the correct log levels:
+   add audit syslogAction &lt;action_name&gt; &lt;log_server_ip&gt; -logLevel EMERGENCY ALERT CRITICAL ERROR WARNING NOTICE INFORMATIONAL
+3. Run the following command to create the syslog policy:
+   add audit syslogPolicy &lt;policy_name&gt; true &lt;action_name&gt;
+4. Run the following command to bind the policy globally:
+   bind audit syslogGlobal -policyName &lt;policy_name&gt; -priority &lt;priority_number&gt;
+5. Run the following command to save the configuration:
+   save ns config</fixtext><fix id="F-93783r1318332_fix" /><check system="C-93878r1318331_chk"><check-content-ref href="Citrix_NetScaler_NDM_STIG_STIG.xml" name="M" /><check-content>Verify the NetScaler appliance is configured to send log data to a central log server and forward them for alerting.
+
+Method 1: GUI Verification
+1. Log in to the NetScaler GUI.
+2. Navigate to System &gt;&gt; Auditing &gt;&gt; Syslog.
+3. On the "Servers" tab, verify an external syslog server is configured pointing to a centralized log server IP.
+4. Select the active syslog action (server) and select "Edit".
+5. Under "Log Levels", select "Custom" and verify all log levels are checked EXCEPT for "Debug".
+6. Select the "Policies" tab and verify a policy exists targeting the syslog server.
+7. From the "Select Action" drop-down menu on the main syslog page, select "Advanced Policy Global Bindings".
+8. Verify that the syslog policy is listed and actively bound globally to ensure all events are forwarded to the SIEM in real time.
+
+Method 2: CLI Verification
+1. Log in to the NetScaler CLI.
+2. Run the following command to view global syslog bindings:
+   show audit syslogGlobal
+3. Verify a syslog policy is globally bound.
+4. Run the following command for the active external logging action:
+   show audit syslogAction &lt;action_name&gt;
+5. Verify the action points to an external "Server IP".
+6. Verify the "Log Level" includes EMERGENCY, ALERT, CRITICAL, ERROR, WARNING, NOTICE, and INFORMATIONAL.
+7. Verify "DEBUG" is not included.
+
+If the active syslog action does not capture all required log levels (excluding Debug), or if it is not globally bound to forward logs to a central log server, this is a finding.</check-content></check></Rule></Group><Group id="V-289189"><title>SRG-APP-000435-NDM-000315</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-289189r1318336_rule" weight="10.0" severity="medium"><version>CTNS-ND-000640</version><title>The NetScaler appliance must be configured to protect against known types of denial-of-service (DoS) attacks by employing organization-defined security safeguards.</title><description>&lt;VulnDiscussion&gt;DoS is a condition when a resource is not available for legitimate users. When this occurs, the organization either cannot accomplish its mission or must operate at degraded capacity.
+
+This requirement addresses the configuration of network devices to mitigate the impact of DoS attacks that have occurred or are ongoing on device availability. For each network device, known and potential DoS attacks must be identified and solutions for each type implemented. A variety of technologies exist to limit or, in some cases, eliminate the effects of DoS attacks (e.g., limiting processes or restricting the number of sessions the device opens at one time). Employing increased capacity and bandwidth, combined with service redundancy, may reduce the susceptibility to some DoS attacks.
+
+The security safeguards cannot be defined at the DoW level because they vary according to the capabilities of the individual network devices and the security controls applied on the adjacent networks (for example, firewalls performing packet filtering to block DoS attacks).&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Citrix NetScaler NDM STIG</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Citrix NetScaler NDM STIG</dc:subject><dc:identifier>5780</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-002385</ident><fixtext fixref="F-93784r1318335_fix">Configure the NetScaler appliance to mitigate DoS attacks against the management plane by employing strict Extended ACLs.
+
+Method 1: GUI Configuration
+1. Log in to the NetScaler GUI.
+2. Navigate to System &gt;&gt; Network &gt;&gt; ACLs and select the "Extended ACLs" tab.
+3. Select "Add" to create an ALLOW rule.
+4. Enter an ACL Name, set the "ACL Action" to "ALLOW", specify the authorized Source IP, set the "Protocol" to "TCP", specify the Destination Port (e.g., 22 or 443), and set a low Priority number.
+5. Select "Create".
+6. Repeat Steps 3 through 5 to create separate "ALLOW" rules for each necessary management port.
+7. Select "Add" to create a "DENY" rule.
+8. Enter an ACL Name, set the "ACL Action" to "DENY", specify the Destination Port, and set a high Priority number.
+9. Select "Create".
+10. Repeat Steps 7 through 9 to create separate "DENY" rules for each management port.
+11. From the "Action" drop-down menu, select "Apply".
+12. Save the running configuration.
+
+Method 2: CLI Configuration
+1. Log in to the NetScaler CLI.
+2. Run the following commands to create specific "ALLOW" rules for trusted management sources (ensure these are assigned a low-priority number for high precedence):
+   add ns acl &lt;Allow_SSH_Rule&gt; ALLOW -srcIP &lt;Authorized_Source&gt; -destIP &lt;NSIP&gt; -protocol TCP -destPort 22 -priority &lt;low_priority_number&gt;
+   add ns acl &lt;Allow_HTTPS_Rule&gt; ALLOW -srcIP &lt;Authorized_Source&gt; -destIP &lt;NSIP&gt; -protocol TCP -destPort 443 -priority &lt;low_priority_number&gt;
+3. Run the following commands to create default "DENY" rules for management ports (ensure these are assigned a high-priority number for lowest precedence):
+   add ns acl &lt;Deny_SSH_Rule&gt; DENY -destIP &lt;NSIP&gt; -protocol TCP -destPort 22 -priority &lt;high_priority_number&gt;
+   add ns acl &lt;Deny_HTTPS_Rule&gt; DENY -destIP &lt;NSIP&gt; -protocol TCP -destPort 443 -priority &lt;high_priority_number&gt;
+4. Run the following command to apply the ACLs to the packet engine:
+   apply ns acls
+5. Run the following command to save the configuration:
+   save ns config</fixtext><fix id="F-93784r1318335_fix" /><check system="C-93879r1318334_chk"><check-content-ref href="Citrix_NetScaler_NDM_STIG_STIG.xml" name="M" /><check-content>Verify the NetScaler appliance protects against DoS attacks targeting the management plane by employing strict Access Control Lists (ACLs) to limit authorized sources.
+
+Method 1: GUI Verification
+1. Log in to the NetScaler GUI.
+2. Navigate to System &gt;&gt; Network &gt;&gt; ACLs and select the "Extended ACLs" tab.
+3. Verify that configured "ALLOW" rules explicitly restrict traffic destined for the management IP to only organization-defined authorized source subnets.
+4. Verify the absence of overly permissive rules (e.g., allowing "ANY" source to management ports).
+5. Verify a default "DENY" rule exists at the lowest precedence (highest priority number) to drop all other unauthorized traffic.
+
+Method 2: CLI Verification
+1. Log in to the NetScaler CLI.
+2. Run the following command:
+   show ns acl
+3. Verify that "ALLOW" rules explicitly define authorized "srcIP" (source) and "destIP" (NSIP) parameters for management ports (e.g., 22, 443).
+4. Verify that a default "DENY" rule exists with a lower precedence.
+5. Verify the "State" for these ACLs is "APPLIED".
+
+If strict ACLs are not configured and applied to limit access to the management plane, this is a finding.</check-content></check></Rule></Group><Group id="V-289190"><title>SRG-APP-000880-NDM-000290</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-289190r1318339_rule" weight="10.0" severity="medium"><version>CTNS-ND-000780</version><title>The NetScaler appliance must be configured to protect nonlocal maintenance sessions by separating the maintenance session from other network sessions with the system by logically separated communications paths.</title><description>&lt;VulnDiscussion&gt;Nonlocal maintenance and diagnostic activities are conducted by individuals who communicate through either an external or internal network. Communications paths can be logically separated using encryption.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Citrix NetScaler NDM STIG</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Citrix NetScaler NDM STIG</dc:subject><dc:identifier>5780</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-004192</ident><fixtext fixref="F-93785r1318338_fix">Configure the NetScaler appliance to protect nonlocal maintenance sessions by disabling management access on data plane IPs.
+
+Method 1: GUI Configuration
+1. Log in to the NetScaler GUI.
+2. Navigate to System &gt;&gt; Network &gt;&gt; IPs &gt;&gt; IPv4s.
+3. Secure the NSIP: Select the NSIP and select "Edit". Ensure "Enable Management Access" and "Secure Access Only" are selected, and select "OK".
+4. Secure the SNIPs/VIPs: Select each SNIP and VIP and select "Edit". Ensure the "Enable Management Access" checkbox is NOT selected and select "OK".
+5. Save the running configuration.
+
+Method 2: CLI Configuration
+1. Log in to the NetScaler CLI.
+2. Run the following command to secure the NSIP (Warning: Ensure "-mgmtAccess" is "ENABLED" on the NSIP at all times):
+   set ns ip &lt;NSIP_Address&gt; -mgmtAccess ENABLED -restrictAccess ENABLED
+3. Run the following command for all other data plane IPs (SNIPs/VIPs) to disable management access:
+   set ns ip &lt;IP_Address&gt; -mgmtAccess DISABLED
+4. Run the following command to save the configuration:
+   save ns config</fixtext><fix id="F-93785r1318338_fix" /><check system="C-93880r1318337_chk"><check-content-ref href="Citrix_NetScaler_NDM_STIG_STIG.xml" name="M" /><check-content>Verify the NetScaler appliance protects nonlocal maintenance sessions by separating the maintenance session from other network sessions.
+
+Method 1: GUI Verification
+1. Log in to the NetScaler GUI.
+2. Navigate to System &gt;&gt; Network &gt;&gt; IPs &gt;&gt; IPv4s.
+3. Review the list of configured IP addresses.
+4. Select each Subnet IP (SNIP) and Virtual IP (VIP) and select "Edit".
+5. Verify the "Enable Management Access" checkbox is NOT selected for all data plane IPs.
+6. Select the NetScaler IP (NSIP), select "Edit", and verify "Enable Management Access" and "Secure Access Only" are selected.
+
+Method 2: CLI Verification
+1. Log in to the NetScaler CLI.
+2. Run the following command to view all configured IP addresses:
+   show ns ip
+3. Review the output and verify that "Management Access: ENABLED" is strictly limited to the NSIP.
+4. Verify that "Management Access: DISABLED" is set for all other data plane IPs (SNIPs and VIPs).
+
+If management access is enabled on any data plane IP (SNIP or VIP) preventing logical separation of management traffic, this is a finding.</check-content></check></Rule></Group><Group id="V-289191"><title>SRG-APP-000920-NDM-000320</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-289191r1318342_rule" weight="10.0" severity="medium"><version>CTNS-ND-000800</version><title>The NetScaler appliance must be configured to synchronize system clocks within and between systems or system components.</title><description>&lt;VulnDiscussion&gt;Time synchronization of system clocks is essential for the correct execution of many system services, including identification and authentication processes that involve certificates and time-of-day restrictions as part of access control. Denial of service (DoS) or failure to deny expired credentials may result without properly synchronized clocks within and between systems and system components. Time is commonly expressed in Coordinated Universal Time (UTC), a modern continuation of Greenwich Mean Time (GMT), or local time with an offset from UTC. The granularity of time measurements refers to the degree of synchronization between system clocks and reference clocks, such as clocks synchronizing within hundreds of milliseconds or tens of milliseconds. Organizations may define different time granularities for system components. Time service can be critical to other security capabilities such as access control and identification and authentication depending on the nature of the mechanisms used to support the capabilities.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Citrix NetScaler NDM STIG</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Citrix NetScaler NDM STIG</dc:subject><dc:identifier>5780</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-004922</ident><fixtext fixref="F-93786r1318341_fix">Configure the NetScaler appliance to synchronize its clock with an authoritative, organization-defined time source.
+
+Method 1: GUI Configuration
+1. Log in to the NetScaler GUI.
+2. Navigate to System &gt;&gt; NTP Servers.
+3. Select "Add" if no server is listed, enter the IP address of an approved server, and select "Create".
+4. Select an existing server and select "Edit" to update the configuration if a server is listed but is incorrect.
+5. Save the running configuration.
+
+Method 2: CLI Configuration
+1. Log in to the NetScaler CLI.
+2. Run the following command to add a new NTP server configuration:
+   add ntp server &lt;NTP_Server_IP&gt;
+3. Run the following command to update an existing NTP server configuration:
+   set ntp server &lt;NTP_Server_IP&gt;
+4. Run the following command to save the configuration:
+   save ns config
+5. To force an immediate synchronization, run the following command:
+   enable ntp sync</fixtext><fix id="F-93786r1318341_fix" /><check system="C-93881r1318340_chk"><check-content-ref href="Citrix_NetScaler_NDM_STIG_STIG.xml" name="M" /><check-content>Verify the NetScaler appliance is configured to synchronize its internal clock with an authoritative, organization-defined time source.
+
+Method 1: GUI Verification
+1. Log in to the NetScaler GUI.
+2. Navigate to System &gt;&gt; NTP Servers.
+3. Verify at least one authoritative, DoW-approved time server is listed.
+4. Navigate to System &gt;&gt; Diagnostics and select "Command Line Interface".
+5. Run the following command and verify an active association is reported:
+   show ntp status
+
+Method 2: CLI Verification
+1. Log in to the NetScaler CLI.
+2. Run the following command to verify an NTP server is configured:
+   show ntp server
+3. Verify the output lists at least one organizationally approved NTP server.
+4. Run the following command to verify the appliance is actively synchronized:
+   show ntp status
+5. Verify the output shows an active association (e.g., a "peer status" of "sys peer"). (Note: "No association ID's returned" is a finding).
+
+If the NetScaler is not configured with an approved NTP server or if it is not synchronized, this is a finding.</check-content></check></Rule></Group><Group id="V-289192"><title>SRG-APP-000516-NDM-000336</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-289192r1318345_rule" weight="10.0" severity="high"><version>CTNS-ND-000680</version><title>The NetScaler appliance must be configured to use an external authentication server for the purpose of authenticating users prior to granting administrative access.</title><description>&lt;VulnDiscussion&gt;Centralized management of authentication settings increases the security of remote and nonlocal access methods. This control is particularly important protection against the insider threat. With robust centralized management, audit records for administrator account access to the organization's network devices can be more readily analyzed for trends and anomalies. The alternative method of defining administrator accounts on each device exposes the device configuration to remote access authentication attacks and system administrator (SAs) with multiple authenticators for each network device.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Citrix NetScaler NDM STIG</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Citrix NetScaler NDM STIG</dc:subject><dc:identifier>5780</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000370</ident><fixtext fixref="F-93787r1318344_fix">Configure the NetScaler appliance to use an external authentication server for administrative access.
+
+Note: This procedure uses LDAP as the primary example. The principle applies to other protocols such as RADIUS and TACACS+, though the specific commands and attribute names may differ.
+
+Method 1: GUI Configuration
+1. Log in to the NetScaler GUI.
+2. Navigate to Security &gt;&gt; AAA - Application Traffic &gt;&gt; Policies &gt;&gt; Authentication &gt;&gt; Advanced Policies &gt;&gt; Actions &gt;&gt; LDAP and select "Add".
+3. Create the LDAP action by configuring the Server IP, Port, Base DN, Bind DN, password, and setting the Security Type to "SSL". Select "Create".
+4. Navigate to System &gt;&gt; Authentication &gt;&gt; Advanced Policies &gt;&gt; Authentication Policies and select "Add".
+5. Create a policy for the LDAP action with an expression of "true" and select "Create".
+6. Navigate to the "Global Bindings" page for Authentication Policies.
+7. Select "Add Binding", choose the policy, and set a priority number (e.g., 100). Select "Bind".
+8. Save the running configuration.
+
+Method 2: CLI Configuration
+1. Log in to the NetScaler CLI.
+2. Run the following command to create the LDAP action:
+   add authentication ldapAction &lt;action_name&gt; -serverIP &lt;server_ip&gt; -serverPort 636 -secType SSL -ldapBase "&lt;Base_DN&gt;" -ldapBindDn "&lt;Bind_DN_User&gt;" -ldapBindDnPassword &lt;Password&gt; -ldapLoginName sAMAccountName -groupAttrName memberOf
+3. Run the following command to create the corresponding authentication policy:
+   add authentication policy &lt;policy_name&gt; true &lt;action_name&gt;
+4. Run the following command to bind the policy globally:
+   bind system global &lt;policy_name&gt; -priority 100
+5. Run the following command to save the configuration:
+   save ns config</fixtext><fix id="F-93787r1318344_fix" /><check system="C-93882r1318343_chk"><check-content-ref href="Citrix_NetScaler_NDM_STIG_STIG.xml" name="M" /><check-content>Verify the NetScaler appliance is configured to use an external authentication server for administrative access.
+
+Method 1: GUI Verification
+1. Log in to the NetScaler GUI.
+2. Navigate to System &gt;&gt; Authentication &gt;&gt; Advanced Policies &gt;&gt; Authentication Policies and select "Global Bindings".
+3. Verify an external authentication policy is bound.
+4. Navigate to Security &gt;&gt; AAA - Application Traffic &gt;&gt; Policies &gt;&gt; Authentication &gt;&gt; Advanced Policies &gt;&gt; Actions &gt;&gt; LDAP.
+5. Select and "Edit" the action associated with the globally bound policy and verify that the "Server IP" or "Server Name" field points to an approved external authentication server.
+
+Method 2: CLI Verification
+1. Log in to the NetScaler CLI.
+2. Run the following command to view global authentication bindings:
+   show system global
+3. Verify an external authentication policy is bound globally under "Global authentication policies".
+4. For the bound policy, run the following command to verify it points to an approved server IP address:
+   show authentication ldapAction &lt;action_name&gt;
+
+If the NetScaler is not configured to use an external authentication server for administrative access, this is a finding.</check-content></check></Rule></Group><Group id="V-289193"><title>SRG-APP-000148-NDM-000346</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-289193r1318348_rule" weight="10.0" severity="medium"><version>CTNS-ND-000330</version><title>The NetScaler appliance must be configured with only one local account to be used as the account of last resort in the event the authentication server is unavailable.</title><description>&lt;VulnDiscussion&gt;Authentication for administrative (privileged-level) access to the device is required at all times. An account can be created on the device's local database for use when the authentication server is down or connectivity between the device and the authentication server is not operable. This account is referred to as the account of last resort since it is intended to be used as a last resort and when immediate administrative access is absolutely necessary.
+
+The account of last resort logon credentials must be stored in a sealed envelope and kept in a safe. The safe must be periodically audited to verify the envelope remains sealed. The signature of the auditor and the date of the audit should be added to the envelope as a record. Administrators should secure the credentials and disable the root account (if possible) when not needed for system administration functions.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Citrix NetScaler NDM STIG</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Citrix NetScaler NDM STIG</dc:subject><dc:identifier>5780</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-001358</ident><ident system="http://cyber.mil/cci">CCI-002111</ident><fixtext fixref="F-93788r1318347_fix">Configure the appliance to have only one local account for emergency access and ensure it uses local authentication.
+
+Method 1: GUI Configuration
+1. Log in to the NetScaler GUI.
+2. Navigate to System &gt;&gt; User Administration &gt;&gt; Users.
+3. Remove Extra Local Accounts:
+   a. Select any non-nsroot local administrative account.
+   b. Select "Delete" and confirm.
+4. Disable External Authentication for nsroot:
+   a. Select the "nsroot" user and select "Edit".
+   b. Uncheck the "Enable External Authentication" checkbox.
+   c. Select "OK".
+5. Save the running configuration.
+
+Method 2: CLI Configuration
+1. Log in to the NetScaler CLI.
+2. Run the following command for each extra local administrative account to remove it:
+   rm system user &lt;username&gt;
+3. Run the following command to disable external authentication for the nsroot account:
+   set system user nsroot -externalAuth DISABLED
+4. Run the following command to save the configuration:
+   save ns config</fixtext><fix id="F-93788r1318347_fix" /><check system="C-93883r1318346_chk"><check-content-ref href="Citrix_NetScaler_NDM_STIG_STIG.xml" name="M" /><check-content>Verify the NetScaler appliance has only one local account exists to be used as the account of last resort and that it is configured for local authentication only.
+
+Method 1: GUI Verification
+1. Log in to the NetScaler GUI.
+2. Navigate to System &gt;&gt; User Administration &gt;&gt; Users.
+3. Verify that "nsroot" is the only default local account intended for administrative use.
+4. Select the "nsroot" user and select "Edit".
+5. Verify the "Enable External Authentication" checkbox is not selected.
+
+Method 2: CLI Verification
+1. Log in to the NetScaler CLI.
+2. Run the following command:
+   show system user
+3. Verify that "nsroot" is the only default local account returned.
+4. Run the following command:
+   show system user nsroot
+5. Verify the output displays "External Authentication: DISABLED".
+
+If any other local administrative users exist or if external authentication is enabled for the nsroot account, this is a finding.</check-content></check></Rule></Group><Group id="V-289194"><title>SRG-APP-000411-NDM-000330</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-289194r1318596_rule" weight="10.0" severity="high"><version>CTNS-ND-000630</version><title>The NetScaler appliance must disable the "Call Home" feature for nonlocal maintenance and diagnostic communications.</title><description>&lt;VulnDiscussion&gt;Uncontrolled external connections increase the risk of data leakage and potential use as a covert channel. Disabling the "Call Home" feature ensures all maintenance and diagnostic communications remain under organizational control and occur only through approved, monitored channels.
+
+Nonlocal maintenance and diagnostic activities are those activities conducted by individuals communicating through a network, either an external network (e.g., the internet) or an internal network. 
+
+Currently, Hash-based Message Authentication Code (HMAC) is the only FIPS-approved algorithm for generating and verifying message/data authentication codes in accordance with FIPS 198-1. Products that are FIPS 140-3 validated will have an HMAC that meets specification; however, the option must be configured for use as the only message authentication code used for authentication to cryptographic modules.
+
+Separate requirements for configuring applications and protocols used by each application (e.g., SNMPv3, SSHv2, NTP, HTTPS, and other protocols and applications that require server/client authentication) are required to implement this requirement. Where SSH is used, the SSHv2 protocol suite is required because it includes Layer 7 protocols such as SCP and SFTP, which can be used for secure file transfers.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Citrix NetScaler NDM STIG</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Citrix NetScaler NDM STIG</dc:subject><dc:identifier>5780</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-002890</ident><fixtext fixref="F-93789r1318350_fix">Configure the NetScaler appliance to disable the "Call Home" feature.
+
+Method 1: GUI Configuration
+1. Log in to the NetScaler GUI.
+2. Navigate to System &gt;&gt; Call Home.
+3. Verify the "Enable Call Home" checkbox is NOT selected.
+4. Select "OK".
+5. Save the running configuration.
+
+Method 2: CLI Configuration
+1. Log in to the NetScaler CLI.
+2. Run the following command to disable the Call Home feature:
+   disable callHome
+3. Run the following command to save the configuration:
+   save ns config</fixtext><fix id="F-93789r1318350_fix" /><check system="C-93884r1318349_chk"><check-content-ref href="Citrix_NetScaler_NDM_STIG_STIG.xml" name="M" /><check-content>Verify the NetScaler appliance has the "Call Home" feature for nonlocal maintenance and diagnostic communications disabled.
+
+Method 1: GUI Verification
+1. Log in to the NetScaler GUI.
+2. Navigate to System &gt;&gt; Call Home.
+3. Verify that the "Enable Call Home" checkbox is NOT selected.
+
+Method 2: CLI Verification
+1. Log in to the NetScaler CLI.
+2. Run the following command:
+   show callHome
+3. Verify the output displays "CallHome: Disabled".
+
+If the Call Home feature is enabled, this is a finding.</check-content></check></Rule></Group><Group id="V-289195"><title>SRG-APP-000068-NDM-000215</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-289195r1318354_rule" weight="10.0" severity="medium"><version>CTNS-ND-000130</version><title>The NetScaler appliance must display and retain the Standard Mandatory DoW Notice and Consent Banner on all management interfaces until explicitly acknowledged by the administrator.</title><description>&lt;VulnDiscussion&gt;Display of the DoW-approved use notification before granting access to the network device ensures privacy and security notification verbiage used is consistent with applicable federal laws, Executive Orders, directives, policies, regulations, standards, and guidance.
+
+System use notifications are required only for access via logon interfaces with human users.
+
+Satisfies: SRG-APP-000068-NDM-000215, SRG-APP-000069-NDM-000216&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Citrix NetScaler NDM STIG</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Citrix NetScaler NDM STIG</dc:subject><dc:identifier>5780</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000048</ident><ident system="http://cyber.mil/cci">CCI-000050</ident><fixtext fixref="F-93790r1318353_fix">Configure the NetScaler appliance to display and retain the Standard Mandatory DoW Notice and Consent Banner on both the GUI and CLI management interfaces.
+
+Method: CLI and SCP Configuration
+1. On a local administrative workstation, create two text files containing the verbatim DoW banner text. Name them exactly "issue.net" and "motd" without file extensions.
+2. From the command line on the local administrative workstation, run the following commands to upload the files to the NetScaler appliance:
+   scp issue.net &lt;NSusername&gt;@&lt;NSIP_Address&gt;:/nsconfig/
+   scp motd &lt;NSusername&gt;@&lt;NSIP_Address&gt;:/nsconfig/
+3. Log in to the NetScaler CLI.
+4. Run the following command to save the configuration changes:
+   save ns config
+5. Run the following command to reboot the appliance for the changes to take effect:
+   reboot
+
+Use the following verbiage for applications that can accommodate banners of 1300 characters:
+"You are accessing a U.S. Government (USG) Information System (IS) that is provided for USG-authorized use only. By using this IS (which includes any device attached to this IS), you consent to the following conditions:
+- The USG routinely intercepts and monitors communications on this IS for purposes including, but not limited to, penetration testing, COMSEC monitoring, network operations and defense, personnel misconduct (PM), law enforcement (LE), and counterintelligence (CI) investigations.
+- At any time, the USG may inspect and seize data stored on this IS.
+- Communications using, or data stored on, this IS are not private, are subject to routine monitoring, interception, and search, and may be disclosed or used for any USG-authorized purpose.
+- This IS includes security measures (e.g., authentication and access controls) to protect USG interests--not for your personal benefit or privacy.
+- Notwithstanding the above, using this IS does not constitute consent to PM, LE or CI investigative searching or monitoring of the content of privileged communications, or work product, related to personal representation or services by attorneys, psychotherapists, or clergy, and their assistants. Such communications and work product are private and confidential. See User Agreement for details."
+
+Use the following verbiage for operating systems that have severe limitations on the number of characters that can be displayed in the banner:
+"I've read &amp; consent to terms in IS user agreem't."</fixtext><fix id="F-93790r1318353_fix" /><check system="C-93885r1318352_chk"><check-content-ref href="Citrix_NetScaler_NDM_STIG_STIG.xml" name="M" /><check-content>Verify the NetScaler appliance displays and retains the Standard Mandatory DoW Notice and Consent Banner before granting access to both the GUI and CLI management interfaces.
+
+Method 1: GUI Verification
+1. Navigate to the NetScaler management login page (https://&lt;NSIP_Address&gt;).
+2. Verify the DoW Notice and Consent Banner is displayed and requires explicit acknowledgment before credentials can be processed to grant access.
+
+Method 2: CLI Verification
+1. Initiate an SSH connection to the NetScaler IP (&lt;NSIP_Address&gt;).
+2. Verify the DoW banner is displayed as a pre-authentication banner before the username/password prompts, halting the process until the user takes the explicit action of entering credentials.
+
+If the banner is not displayed and retained before access is granted to either the GUI or CLI, this is a finding.</check-content></check></Rule></Group><Group id="V-289196"><title>SRG-APP-000164-NDM-000252</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-289196r1318357_rule" weight="10.0" severity="medium"><version>CTNS-ND-000370</version><title>The NetScaler appliance must enforce a minimum 15-character password length.</title><description>&lt;VulnDiscussion&gt;Password complexity, or strength, is a measure of the effectiveness of a password in resisting attempts at guessing and brute-force attacks. Password length is one factor of several that helps to determine strength and how long it takes to crack a password.
+
+The shorter the password, the lower the number of possible combinations that must be tested before the password is compromised. Use of more characters in a password helps to increase exponentially the time and/or resources required to compromise the password.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Citrix NetScaler NDM STIG</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Citrix NetScaler NDM STIG</dc:subject><dc:identifier>5780</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-004066</ident><fixtext fixref="F-93791r1318356_fix">Configure the NetScaler appliance to enforce a minimum 15-character password length for local accounts.
+
+Method 1: GUI Configuration
+1. Log in to the NetScaler GUI.
+2. Navigate to System &gt;&gt; Settings.
+3. Under the "Settings" section, select "Change Global System Settings".
+4. Enter "15" in the "Min Password Length" field.
+5. Select "OK".
+6. Save the running configuration.
+
+Method 2: CLI Configuration
+1. Log in to the NetScaler CLI.
+2. Run the following command:
+   set system parameter -minPasswordLen 15
+3. Run the following command to save the configuration:
+   save ns config</fixtext><fix id="F-93791r1318356_fix" /><check system="C-93886r1318355_chk"><check-content-ref href="Citrix_NetScaler_NDM_STIG_STIG.xml" name="M" /><check-content>Verify the NetScaler appliance enforces a minimum 15-character password length for local administrative accounts.
+
+Note: This control applies to the appliance's local user accounts (e.g., nsroot). Password length for external accounts is managed by the external directory service.
+
+Method 1: GUI Verification
+1. Log in to the NetScaler GUI.
+2. Navigate to System &gt;&gt; Settings.
+3. Under the "Settings" section, select "Change Global System Settings".
+4. Verify "Min Password Length" is set to "15" or greater.
+
+Method 2: CLI Verification
+1. Log in to the NetScaler CLI.
+2. Run the following command:
+   show system parameter
+3. Verify the "Minpasswordlen" parameter is set to "15" or greater.
+
+If the minimum password length is less than 15, this is a finding.</check-content></check></Rule></Group><Group id="V-289197"><title>SRG-APP-000038-NDM-000213</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-289197r1318558_rule" weight="10.0" severity="medium"><version>CTNS-ND-000110</version><title>The NetScaler appliance must enforce approved authorizations for controlling the flow of management information within the network device based on information flow control policies.</title><description>&lt;VulnDiscussion&gt;A mechanism to detect and prevent unauthorized communication flow must be configured or provided as part of the system design. If management information flow is not enforced based on approved authorizations, the network device may become compromised. Information flow control regulates where management information is allowed to travel within a network device. The flow of all management information must be monitored and controlled so it does not introduce any unacceptable risk to the network device or data. 
+
+Application-specific examples of enforcement occur in systems that employ rule sets or establish configuration settings that restrict protocol access (e.g., FTP, SSH) to only IP addresses designated for management.
+
+Applications providing information flow control must be able to enforce approved authorizations for controlling the flow of management information within the system in accordance with applicable policy.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Citrix NetScaler NDM STIG</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Citrix NetScaler NDM STIG</dc:subject><dc:identifier>5780</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-001368</ident><fixtext fixref="F-93792r1318359_fix">Configure the NetScaler appliance to enforce information flow control policies for management traffic by implementing Extended ACLs.
+
+Method 1: GUI Configuration
+1. Log in to the NetScaler GUI.
+2. Navigate to System &gt;&gt; Network &gt;&gt; ACLs and select the "Extended ACLs" tab.
+3. Select "Add" to create a new Extended ACL.
+4. Create an "ALLOW" rule for TCP port 22 from the authorized management subnet to the NSIP. Assign a unique priority number.
+5. Create a separate "ALLOW" rule for TCP port 443 from the authorized management subnet to the NSIP. Assign a unique priority number.
+6. Apply the ACLs (typically by selecting the rule and clicking "Apply").
+7. Save the running configuration.
+
+Method 2: CLI Configuration
+1. Log in to the NetScaler CLI.
+2. Run the following command, substituting the placeholders with the organization's specific management subnet, NSIP, and a unique priority number, to create the ACL for SSH:
+   add ns acl &lt;acl_name_ssh&gt; ALLOW -srcIP &lt;management_subnet&gt; -destIP &lt;NSIP_Address&gt; -protocol TCP -destPort 22 -priority &lt;unique_priority_number&gt;
+3. Run the following command to create the ACL for HTTPS, using a separate unique priority number:
+   add ns acl &lt;acl_name_https&gt; ALLOW -srcIP &lt;management_subnet&gt; -destIP &lt;NSIP_Address&gt; -protocol TCP -destPort 443 -priority &lt;unique_priority_number&gt;
+4. Run the following command to apply the ACLs:
+   apply acls
+5. Run the following command to save the configuration:
+   save ns config</fixtext><fix id="F-93792r1318359_fix" /><check system="C-93887r1318358_chk"><check-content-ref href="Citrix_NetScaler_NDM_STIG_STIG.xml" name="M" /><check-content>Verify the NetScaler appliance enforces approved authorizations for controlling the flow of management information by restricting access to the NetScaler IP (NSIP) using Extended ACLs.
+
+Method 1: GUI Verification
+1. Log in to the NetScaler GUI.
+2. Navigate to System &gt;&gt; Network &gt;&gt; ACLs and select the "Extended ACLs" tab.
+3. Verify "ALLOW" rules exist that restrict access on management ports (e.g., TCP 22 for SSH, TCP 443 for HTTPS) to the NSIP from only authorized management subnets.
+
+Method 2: CLI Verification
+1. Log in to the NetScaler CLI.
+2. Run the following command to view configured ACLs:
+   show ns acl
+3. Verify Extended ACLs are configured with an "ALLOW" action for management ports (e.g., 22, 443) sourced only from authorized management subnets destined for the NSIP.
+
+If Extended ACLs are not configured to restrict management access to the NSIP from authorized subnets, this is a finding.</check-content></check></Rule></Group><Group id="V-289198"><title>SRG-APP-000329-NDM-000287</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-289198r1318363_rule" weight="10.0" severity="medium"><version>CTNS-ND-000540</version><title>The NetScaler appliance must enforce organization-defined role-based access control (RBAC) policies over defined subjects and objects.</title><description>&lt;VulnDiscussion&gt;Organizations can create specific roles based on job functions and the authorizations (i.e., privileges) to perform needed operations on organizational information systems associated with the organization-defined roles. When administrators are assigned to the organizational roles, they inherit the authorizations or privileges defined for those roles. RBAC simplifies privilege administration for organizations because privileges are not assigned directly to every administrator (which can be a significant number of individuals for mid- to large-size organizations) but are instead acquired through role assignments. RBAC can be implemented either as a mandatory or discretionary form of access control.
+
+The RBAC policies and the subjects and objects are defined uniquely for each network device, so they cannot be specified in the requirement.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Citrix NetScaler NDM STIG</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Citrix NetScaler NDM STIG</dc:subject><dc:identifier>5780</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-002169</ident><ident system="http://cyber.mil/cci">CCI-000366</ident><fixtext fixref="F-93793r1318362_fix">Configure the NetScaler appliance to enforce role-based access control policies over defined subjects and objects.
+
+Method 1: GUI Configuration
+1. Log in to the NetScaler GUI.
+2. Navigate to Security &gt;&gt; AAA - Application Traffic &gt;&gt; Virtual Servers.
+3. Select the administrative AAA vServer, select "Edit", and bind the policy that directs authentication to the external server.
+4. Navigate to System &gt;&gt; User Administration &gt;&gt; Groups and select "Add".
+5. Enter a "Group Name" that matches the group name in the external directory.
+6. Under "Command Policies", bind a restrictive command policy (e.g., "readonly").
+7. Select "Create".
+8. Save the running configuration.
+
+Method 2: CLI Configuration
+1. Log in to the NetScaler CLI.
+2. Run the following command to bind the external authentication policy:
+   bind authentication vserver &lt;vserver_name&gt; -policy &lt;policy_name&gt; -priority 100
+3. Run the following command to create the system group:
+   add system group &lt;group_name&gt;
+4. Run the following command to bind the restrictive command policy:
+   bind system group &lt;group_name&gt; -policyName readonly -priority 100
+5. Run the following command to save the configuration:
+   save ns config</fixtext><fix id="F-93793r1318362_fix" /><check system="C-93888r1318361_chk"><check-content-ref href="Citrix_NetScaler_NDM_STIG_STIG.xml" name="M" /><check-content>Verify the NetScaler appliance enforces role-based access control policies over defined subjects and objects.
+
+Method 1: GUI Verification
+1. Log in to the NetScaler GUI.
+2. Navigate to Security &gt;&gt; AAA - Application Traffic &gt;&gt; Virtual Servers.
+3. Select the administrative AAA vServer and select "Edit".
+4. Verify an external authentication policy (e.g., LDAP) is bound.
+5. Navigate to System &gt;&gt; User Administration &gt;&gt; Groups.
+6. Select a nonprivileged group and select "Edit".
+7. Verify a restrictive Command Policy (e.g., "readonly") is bound.
+
+Method 2: CLI Verification
+1. Log in to the NetScaler CLI.
+2. Run the following command to verify the authentication method:
+   show authentication vserver &lt;vserver_name&gt;
+3. Verify an external authentication policy is bound.
+4. Run the following command to verify group and command policy binding:
+   show system group &lt;group_name&gt;
+5. Verify a restrictive command policy is bound.
+
+If an external authentication policy is not in use or if a restrictive command policy is not bound to nonprivileged groups, this is a finding.</check-content></check></Rule></Group><Group id="V-289199"><title>SRG-APP-000166-NDM-000254</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-289199r1318366_rule" weight="10.0" severity="medium"><version>CTNS-ND-000380</version><title>The NetScaler appliance must enforce password complexity for local administrative accounts by requiring a combination of uppercase, lowercase, numeric, and special characters.</title><description>&lt;VulnDiscussion&gt;Use of complex passwords helps to increase the time and resources required to compromise the password. Password complexity, or strength, is a measure of the effectiveness of a password in resisting attempts at guessing and brute-force attacks.
+
+Password complexity is one factor of several that determine how long it takes to crack a password. The more complex the password is, the greater the number of possible combinations that need to be tested before the password is compromised.
+
+Multifactor authentication (MFA) is required for all administrative and user accounts on the NetScaler appliance, except for an account of last resort and the nsroot account. Passwords should only be used when MFA using Public Key Infrastructure (PKI) is not available, and for the account of last resort and the nsroot account.
+
+Satisfies: SRG-APP-000166-NDM-000254, SRG-APP-000167-NDM-000255&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Citrix NetScaler NDM STIG</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Citrix NetScaler NDM STIG</dc:subject><dc:identifier>5780</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-004066</ident><ident system="http://cyber.mil/cci">CCI-000060</ident><fixtext fixref="F-93794r1318365_fix">Configure the NetScaler appliance to enforce password complexity for local accounts.
+
+Method 1: GUI Configuration
+1. Log in to the NetScaler GUI.
+2. Navigate to System &gt;&gt; Settings &gt;&gt; Change Global System Settings.
+3. Select "Enable All" (or "Enable Local" if external users are not mapped locally) from the "Strong Password" drop-down menu.
+4. Select "OK".
+5. Save the running configuration.
+
+Method 2: CLI Configuration
+1. Log in to the NetScaler CLI.
+2. Run the following command to enable strong password enforcement:
+   set system parameter -strongPassword ENABLEALL
+3. Run the following command to save the configuration:
+   save ns config</fixtext><fix id="F-93794r1318365_fix" /><check system="C-93889r1318364_chk"><check-content-ref href="Citrix_NetScaler_NDM_STIG_STIG.xml" name="M" /><check-content>Verify the NetScaler appliance enforces password complexity for local accounts by requiring the use of uppercase, lowercase, numeric, and special characters.
+
+Note: This setting enforces complexity for local NetScaler accounts (e.g., nsroot). Password complexity for external accounts is enforced by the authoritative directory service.
+
+Method 1: GUI Verification
+1. Log in to the NetScaler GUI.
+2. Navigate to System &gt;&gt; Settings &gt;&gt; Change Global System Settings.
+3. Verify the "Strong Password" parameter is set to either "Enable Local" or "Enable All".
+
+Method 2: CLI Verification
+1. Log in to the NetScaler CLI.
+2. Run the following command:
+   show system parameter
+3. Verify the "Strongpassword" parameter is set to either "ENABLED" (equivalent to Enable Local) or "ENABLEALL" (equivalent to Enable All).
+
+If the "Strong Password" parameter is set to "DISABLED", this is a finding.</check-content></check></Rule></Group><Group id="V-289200"><title>SRG-APP-000231-NDM-000271</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-289200r1318369_rule" weight="10.0" severity="high"><version>CTNS-ND-000480</version><title>The NetScaler appliance must enforce Role-Based Access Control (RBAC) to restrict access to device configurations, system components, and maintenance functions to authorized personnel only.</title><description>&lt;VulnDiscussion&gt;This requirement is intended to address the confidentiality and integrity of system information at rest (e.g., NetScaler appliance rule sets) when it is located on a storage device within the NetScaler appliance or as a component of the NetScaler. This protection is required to prevent unauthorized alteration, corruption, or disclosure of information when not stored directly on the NetScaler appliance.
+
+Files on the NetScaler appliance or on removable media used by the NetScaler appliance must have their permissions set to allow read or write access to those accounts that are specifically authorized to access or change them. Note that different administrative accounts or roles will have varying levels of access.
+
+File permissions must be set so that only authorized administrators can read or change their contents. Whenever files are written to removable media and the media removed from the device, the media must be handled appropriately for the classification and sensitivity of the data stored on the NetScaler appliance.
+
+Satisfies: SRG-APP-000231-NDM-000271, SRG-APP-000340-NDM-000288, SRG-APP-000028-NDM-000210&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Citrix NetScaler NDM STIG</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Citrix NetScaler NDM STIG</dc:subject><dc:identifier>5780</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-001199</ident><ident system="http://cyber.mil/cci">CCI-002235</ident><ident system="http://cyber.mil/cci">CCI-001404</ident><fixtext fixref="F-93795r1318368_fix">Configure RBAC to prevent nonprivileged users from executing privileged functions by assigning them to groups with restrictive command policies.
+
+Method 1: GUI Configuration
+1. Log in to the NetScaler GUI.
+2. Navigate to System &gt;&gt; User Administration &gt;&gt; Groups.
+3. Select an overly permissive nonprivileged group and select "Edit".
+4. Under "Command Policies", select any overly permissive policies (e.g., superuser) and select "Unbind".
+5. Select "Add Binding", choose a restrictive policy (e.g., "readonly"), and select "Bind".
+6. Save the running configuration.
+
+Method 2: CLI Configuration
+1. Log in to the NetScaler CLI.
+2. For any nonprivileged group with overly permissive policies, run the following command to remove the policy:
+   unbind system group &lt;group_name&gt; -policyName &lt;overly_permissive_policy_name&gt;
+3. Run the following command to bind a restrictive command policy to enforce least privilege:
+   bind system group &lt;group_name&gt; -policyName readonly -priority &lt;priority_number&gt;
+4. Run the following command to save the configuration:
+   save ns config</fixtext><fix id="F-93795r1318368_fix" /><check system="C-93890r1318367_chk"><check-content-ref href="Citrix_NetScaler_NDM_STIG_STIG.xml" name="M" /><check-content>Verify the NetScaler appliance enforces RBAC to restrict access to device configurations, system components, maintenance functions, and system files to authorized personnel only.
+
+Method 1: GUI Verification
+1. Log in to the NetScaler GUI as a superuser.
+2. Navigate to System &gt;&gt; User Administration &gt;&gt; Groups.
+3. Select a nonprivileged administrative group and select "Edit".
+4. Under "Command Policies", verify the group is not bound to "superuser" or "sysadmin" policies and that only restrictive, least-privilege policies are bound.
+5. Log out and log back in as a member of the nonprivileged group.
+6. Navigate to any configuration or diagnostic page and verify that privileged functions (e.g., "System Upgrade", "Reboot", "Add", "Edit", "Delete") are inaccessible or greyed out.
+
+Method 2: CLI Verification
+1. Log in to the NetScaler CLI using a nonprivileged test account.
+2. Attempt to execute a privileged configuration command:
+   add server test_server 1.1.1.1
+3. Verify the command is rejected with an "ERROR: Permission denied" message.
+4. Attempt to access the underlying file system shell:
+   shell
+5. Verify the command is rejected with an "ERROR: Permission denied" message.
+
+If nonprivileged users can execute privileged functions, access maintenance utilities, or modify system components and files, this is a finding.</check-content></check></Rule></Group><Group id="V-289201"><title>SRG-APP-000101-NDM-000231</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-289201r1318372_rule" weight="10.0" severity="medium"><version>CTNS-ND-000230</version><title>The NetScaler appliance must generate audit records containing the full-text recording of privileged commands.</title><description>&lt;VulnDiscussion&gt;Reconstruction of harmful events or forensic analysis is not possible if audit records do not contain enough information. 
+
+Organizations consider limiting the additional audit information to only that information explicitly needed for specific audit requirements. The additional information required is dependent on the type of information (i.e., sensitivity of the data and the environment within which it resides). At a minimum, the organization must audit full-text recording of privileged commands. The organization must maintain audit trails in sufficient detail to reconstruct events to determine the cause and impact of compromise.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Citrix NetScaler NDM STIG</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Citrix NetScaler NDM STIG</dc:subject><dc:identifier>5780</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000135</ident><fixtext fixref="F-93796r1318371_fix">Configure the NetScaler appliance to generate audit records containing the full-text recording of privileged commands.
+
+Method 1: GUI Configuration
+1. Log in to the NetScaler GUI.
+2. Navigate to System &gt;&gt; Auditing &gt;&gt; Settings &gt;&gt; Change Auditing Nslog Settings.
+3. Select the "User Defined Audit Log" checkbox.
+4. Select "OK".
+5. Save the running configuration.
+
+Method 2: CLI Configuration
+1. Log in to the NetScaler CLI.
+2. Run the following command to enable command auditing:
+   set audit nslogParams -userDefinedAuditlog YES
+3. Run the following command to save the configuration:
+   save ns config</fixtext><fix id="F-93796r1318371_fix" /><check system="C-93891r1318370_chk"><check-content-ref href="Citrix_NetScaler_NDM_STIG_STIG.xml" name="M" /><check-content>Verify the NetScaler appliance generates audit records containing the full-text recording of privileged commands.
+
+Method 1: GUI Verification
+1. Log in to the NetScaler GUI.
+2. Navigate to System &gt;&gt; Auditing &gt;&gt; Settings &gt;&gt; Change Auditing Nslog Settings.
+3. Verify the "User Defined Audit Log" checkbox is selected.
+
+Method 2: CLI Verification
+1. Log in to the NetScaler CLI.
+2. Run the following command:
+   show audit nslogParams
+3. Verify the "User Defined Auditlog" parameter is set to "YES".
+
+If "User Defined Auditlog" is not set to "YES", this is a finding.</check-content></check></Rule></Group><Group id="V-289202"><title>SRG-APP-000091-NDM-000223</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-289202r1318585_rule" weight="10.0" severity="medium"><version>CTNS-ND-000150</version><title>The NetScaler appliance must generate audit records for all administrative events, privileged command executions, and configuration changes.</title><description>&lt;VulnDiscussion&gt;Without generating audit records that are specific to the security and mission needs of the organization, it would be difficult to establish, correlate, and investigate the events relating to an incident or identify those responsible for one. 
+
+Audit records can be generated from various components within the information system (e.g., module or policy filter).
+
+Satisfies: SRG-APP-000091-NDM-000223, SRG-APP-000343-NDM-000289, SRG-APP-000065-NDM-000214&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Citrix NetScaler NDM STIG</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Citrix NetScaler NDM STIG</dc:subject><dc:identifier>5780</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000172</ident><ident system="http://cyber.mil/cci">CCI-002234</ident><ident system="http://cyber.mil/cci">CCI-000044</ident><fixtext fixref="F-93797r1318374_fix">Configure the NetScaler appliance to generate the required audit records by enabling all appropriate logs and log levels on the syslog action.
+
+Method 1: GUI Configuration
+1. Log in to the NetScaler GUI.
+2. Navigate to System &gt;&gt; Auditing &gt;&gt; Syslog.
+3. Select the "Servers" tab.
+4. Select the active syslog action (server) and select "Edit".
+5. Under "Log Levels", select "Custom".
+6. Check the boxes for ALL log levels EXCEPT "Debug" (ensure Emergency, Alert, Critical, Error, Warning, Notice, and Informational are selected).
+7. Select "OK".
+8. Save the running configuration.
+
+Method 2: CLI Configuration
+1. Log in to the NetScaler CLI.
+2. Run the following command to update the syslog action (replace &lt;action_name&gt; with the appropriate syslog action name):
+   set audit syslogAction &lt;action_name&gt; -logLevel EMERGENCY ALERT CRITICAL ERROR WARNING NOTICE INFORMATIONAL
+3. Run the following command to save the configuration:
+   save ns config</fixtext><fix id="F-93797r1318374_fix" /><check system="C-93892r1318584_chk"><check-content-ref href="Citrix_NetScaler_NDM_STIG_STIG.xml" name="M" /><check-content>Verify the NetScaler appliance generates the required audit records by verifying the active syslog action captures the appropriate logs and log levels.
+
+Method 1: GUI Verification
+1. Log in to the NetScaler GUI.
+2. Navigate to System &gt;&gt; Auditing &gt;&gt; Syslog.
+3. Select the "Servers" tab.
+4. Select the active syslog action (server) and select "Edit".
+5. Under "Log Levels", select "Custom" and verify all log levels are checked EXCEPT for "Debug".
+
+Method 2: CLI Verification
+1. Log in to the NetScaler CLI.
+2. Run the following command to view the active syslog actions:
+   show audit syslogAction
+3. For the active external logging action, verify the "Log Level" includes EMERGENCY, ALERT, CRITICAL, ERROR, WARNING, NOTICE, and INFORMATIONAL.
+4. Verify "DEBUG" is not included.
+
+If the active syslog action does not capture all required log levels (excluding Debug), this is a finding.</check-content></check></Rule></Group><Group id="V-289203"><title>SRG-APP-000133-NDM-000244</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-289203r1318378_rule" weight="10.0" severity="medium"><version>CTNS-ND-000310</version><title>The NetScaler appliance must limit privileges to change the software resident within software libraries.</title><description>&lt;VulnDiscussion&gt;Changes to any software components of the network device can have significant effects on the overall security of the network. Therefore, only qualified and authorized individuals should be allowed administrative access to the network device for implementing any changes or upgrades. If the network device were to enable nonauthorized users to make changes to software libraries, those changes could be implemented without undergoing testing, validation, and approval.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Citrix NetScaler NDM STIG</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Citrix NetScaler NDM STIG</dc:subject><dc:identifier>5780</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-001499</ident><fixtext fixref="F-93798r1318377_fix">Configure the NetScaler appliance to limit privileges to change the software resident within software libraries by enforcing RBAC.
+
+Method 1: GUI Configuration
+1. Log in to the NetScaler GUI.
+2. Navigate to System &gt;&gt; User Administration &gt;&gt; Groups.
+3. Select the nonprivileged administrative group and select "Edit".
+4. Under "Command Policies", unbind any overly permissive policies (e.g., "superuser" or "sysadmin").
+5. Select "Add Binding", choose a restrictive command policy (e.g., "readonly") that denies access to the shell and installation commands, assign a unique priority, and select "Bind".
+6. Save the running configuration.
+
+Method 2: CLI Configuration
+1. Log in to the NetScaler CLI.
+2. Run the following command to unbind overly permissive policies from the nonprivileged group:
+   unbind system group &lt;group_name&gt; -policyName &lt;permissive_policy_name&gt;
+3. Run the following command to bind a restrictive command policy to the group:
+   bind system group &lt;group_name&gt; -policyName readonly -priority 100
+4. Run the following command to save the configuration:
+   save ns config</fixtext><fix id="F-93798r1318377_fix" /><check system="C-93893r1318376_chk"><check-content-ref href="Citrix_NetScaler_NDM_STIG_STIG.xml" name="M" /><check-content>Verify the NetScaler appliance limits privileges to change software resident within software libraries (i.e., perform a system upgrade) using Role-Based Access Control (RBAC).
+
+Method 1: GUI Verification
+1. Log in to the NetScaler GUI as a nonprivileged, delegated administrator.
+2. Navigate to "System".
+3. Verify the "System Upgrade" option is not present or is inaccessible.
+4. Log off and log on as a superuser.
+5. Navigate to System &gt;&gt; System Upgrade and verify the interface is now accessible.
+
+Method 2: CLI Verification
+1. Log in to the NetScaler CLI using a nonprivileged administrative account.
+2. Run the following command to attempt to execute the primary installation script:
+   installns
+3. Verify the command is rejected with an "ERROR: Not authorized to execute this command" message.
+4. Run the following command to attempt to access the underlying shell where installation scripts could be run:
+   shell
+5. Verify the command is rejected with an "ERROR: Not authorized to execute this command" message.
+
+If a nonprivileged user can access the System Upgrade interface or execute the "installns" or "shell" commands, this is a finding.</check-content></check></Rule></Group><Group id="V-289204"><title>SRG-APP-000001-NDM-000200</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-289204r1318381_rule" weight="10.0" severity="medium"><version>CTNS-ND-000010</version><title>The NetScaler appliance must limit the number of concurrent sessions to an organization-defined number for each administrator account and/or administrator account type.</title><description>&lt;VulnDiscussion&gt;Device management includes the ability to control the number of administrators and management sessions that manage a device. Limiting the number of allowed administrators and sessions per administrator based on account type, role, or access type is helpful in limiting risks related to DoS attacks.
+
+This requirement addresses concurrent sessions for administrative accounts and does not address concurrent sessions by a single administrator via multiple administrative accounts. The maximum number of concurrent sessions should be defined based upon mission needs and the operational environment for each system. At a minimum, limits must be set for SSH, HTTPS, account of last resort, and root account sessions.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Citrix NetScaler NDM STIG</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Citrix NetScaler NDM STIG</dc:subject><dc:identifier>5780</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000054</ident><fixtext fixref="F-93799r1318380_fix">Configure the NetScaler appliance to limit the number of concurrent sessions for administrative accounts to three or less.
+
+Method 1: GUI Configuration
+1. Log in to the NetScaler GUI.
+2. Navigate to System &gt;&gt; User Administration &gt;&gt; Users.
+3. Select a standard administrative user and select "Edit".
+4. In the "Maximum Client Sessions" field, enter "3".
+5. Select "OK".
+6. Repeat for all configured administrative users.
+7. Save the running configuration.
+
+Method 2: CLI Configuration
+1. Log in to the NetScaler CLI.
+2. Run the following command for each standard administrative user to limit concurrent sessions to 3:
+   set system user &lt;username&gt; -maxsession 3
+3. Run the following command to save the configuration:
+   save ns config</fixtext><fix id="F-93799r1318380_fix" /><check system="C-93894r1318379_chk"><check-content-ref href="Citrix_NetScaler_NDM_STIG_STIG.xml" name="M" /><check-content>Verify the NetScaler appliance limits the number of concurrent sessions to three or less for all administrative accounts.
+
+Note: The local superuser account (nsroot) is exempt from this parameter to prevent administrative lockout.
+
+Method 1: GUI Verification
+1. Log in to the NetScaler GUI.
+2. Navigate to System &gt;&gt; User Administration &gt;&gt; Users.
+3. Select a standard administrative user and select "Edit".
+4. Verify the "Maximum Client Sessions" field is set to "3" or less.
+5. Repeat for all configured administrative users.
+
+Method 2: CLI Verification
+1. Log in to the NetScaler CLI.
+2. Run the following command to list all configured users:
+   show system user
+3. For each standard administrative user, run the following command:
+   show system user &lt;username&gt;
+4. Verify the "Maximum Client Sessions" parameter is set to "3" or less.
+
+If the "Maximum Client Sessions" parameter is set to "0" (unlimited) or a value greater than "3" for any standard administrative user, this is a finding.</check-content></check></Rule></Group><Group id="V-289205"><title>SRG-APP-000516-NDM-000344</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-289205r1318384_rule" weight="10.0" severity="medium"><version>CTNS-ND-000710</version><title>The NetScaler appliance must obtain its public key certificates from an appropriate certificate policy through an approved service provider.</title><description>&lt;VulnDiscussion&gt;For user certificates, each organization obtains certificates from an approved, shared service provider as required by OMB policy. For federal agencies operating a legacy public key infrastructure cross-certified with the Federal Bridge Certification Authority at medium assurance or higher, this Certification Authority (CA) will suffice.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Citrix NetScaler NDM STIG</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Citrix NetScaler NDM STIG</dc:subject><dc:identifier>5780</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000366</ident><ident system="http://cyber.mil/cci">CCI-001159</ident><fixtext fixref="F-93800r1318383_fix">Configure the NetScaler appliance to use public key certificates obtained from an approved DoW service provider.
+
+Method 1: GUI Configuration
+1. Obtain a valid server certificate and private key from a DoW-approved CA.
+2. Log in to the NetScaler GUI.
+3. Navigate to Traffic Management &gt;&gt; SSL &gt;&gt; Certificates &gt;&gt; Server Certificates and select "Install".
+4. Enter a name, select the certificate and key files, and select "Install".
+5. Navigate to Traffic Management &gt;&gt; Load Balancing &gt;&gt; Services and select the "Internal Services" tab.
+6. Select the "nshttps-127.0.0.1-443" service and select "Edit".
+7. In the "Certificates" section, unbind the default certificate and bind the newly installed DoW certificate.
+8. Save the running configuration.
+
+Method 2: CLI Configuration
+1. Obtain a valid server certificate and private key from a DoW-approved CA and transfer them to the appliance's "/nsconfig/ssl/" directory.
+2. Log in to the NetScaler CLI.
+3. Run the following command to install the approved certificate and key:
+   add ssl certKey &lt;DoW_Cert_Name&gt; -cert &lt;cert_filename&gt; -key &lt;key_filename&gt;
+4. Run the following command to bind the new certificate to the management interface:
+   bind ssl service nshttps-127.0.0.1-443 -certkeyName &lt;DoW_Cert_Name&gt;
+5. Run the following command to unbind the default certificate:
+   unbind ssl service nshttps-127.0.0.1-443 -certkeyName &lt;default_cert_name&gt;
+6. Run the following command to save the configuration:
+   save ns config</fixtext><fix id="F-93800r1318383_fix" /><check system="C-93895r1318382_chk"><check-content-ref href="Citrix_NetScaler_NDM_STIG_STIG.xml" name="M" /><check-content>Verify the NetScaler appliance does not use its default self-signed certificate and obtains its public key certificates from an approved service provider.
+
+Method 1: GUI Verification
+1. Log in to the NetScaler GUI.
+2. Navigate to Traffic Management &gt;&gt; SSL &gt;&gt; Certificates &gt;&gt; Server Certificates.
+3. Select the default self-signed certificate (e.g., "ns-server-certificate").
+4. From the "Action" drop-down menu, select "Show Bindings".
+5. Verify the bindings list is empty, confirming no services are using the default certificate.
+
+Method 2: CLI Verification
+1. Log in to the NetScaler CLI.
+2. Run the following command to verify the management service certificate:
+   show ssl service nshttps-127.0.0.1-443
+3. Verify the "Certkey Name" is set to an organizationally approved certificate, not the default.
+
+If any active service is bound to the default self-signed certificate or if the active certificate is not issued by a DoW-approved CA, this is a finding.</check-content></check></Rule></Group><Group id="V-289206"><title>SRG-APP-000142-NDM-000245</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-289206r1318387_rule" weight="10.0" severity="high"><version>CTNS-ND-000320</version><title>The NetScaler appliance must prohibit insecure management protocols and enforce strong Transport Layer Security (TLS) and secure shell (SSH) encryption for all administrative access.</title><description>&lt;VulnDiscussion&gt;To prevent unauthorized connection of devices, unauthorized transfer of information, or unauthorized tunneling (i.e., embedding of data types within data types), organizations must disable unused or unnecessary physical and logical ports/protocols on information systems.
+
+Network devices are capable of providing a wide variety of functions and services. Some of the functions and services provided by default may not be necessary to support essential organizational operations. Additionally, it is sometimes convenient to provide multiple services from a single component (e.g., email and web services); however, doing so increases risk over limiting the services provided by any one component. 
+
+To support the requirements and principles of least functionality, the NetScaler appliance must support the organizational requirements providing only essential capabilities and limiting the use of ports, protocols, and/or services to only those required, authorized, and approved. Some network devices have capabilities enabled by default; if these capabilities are not necessary, they must be disabled. If a particular capability is used, then it must be documented and approved.
+
+Satisfies: SRG-APP-000142-NDM-000245, SRG-APP-000172-NDM-000259&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Citrix NetScaler NDM STIG</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Citrix NetScaler NDM STIG</dc:subject><dc:identifier>5780</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000382</ident><ident system="http://cyber.mil/cci">CCI-000197</ident><fixtext fixref="F-93801r1318386_fix">Configure the NetScaler appliance to enforce strong cryptographic protocols for all management access and disable insecure protocols.
+
+Method 1: GUI Configuration
+1. Restrict Management Access:
+   a. Log in to the NetScaler GUI.
+   b. Navigate to System &gt;&gt; Network &gt;&gt; IPs &gt;&gt; IPv4s.
+   c. Select the NetScaler NSIP, select "Edit", and select the "Secure Access Only" checkbox to disable Telnet, HTTP, and FTP. Select "OK".
+2. Secure TLS Protocols:
+   a. Navigate to System &gt;&gt; Profiles &gt;&gt; SSL Profile.
+   b. Select "Add" to create a new secure profile.
+   c. Name the profile.
+   d. Uncheck the boxes for "SSLv3", "TLSv1.0", and "TLSv1.1". Select "OK".
+   e. Navigate to Traffic Management &gt;&gt; SSL &gt;&gt; Services.
+   f. Select the "nshttps-127.0.0.1-443" service and select "Edit".
+   g. Under "Profiles", select the newly created secure profile from the SSL Profile drop-down menu. Select "OK".
+3. Save the running configuration.
+
+Method 2: CLI Configuration
+1. Log in to the NetScaler CLI.
+2. Restrict Management Access by running the following command:
+   set ns ip &lt;NSIP_Address&gt; -restrictAccess ENABLED
+3. Secure TLS Protocols by running the following commands:
+   add ssl profile &lt;profile_name&gt; -sslProfileType FrontEnd -tls1 DISABLED -tls11 DISABLED -ssl3 DISABLED
+   set ssl service nshttps-127.0.0.1-443 -sslProfile &lt;profile_name&gt;
+4. Run the following command to save the configuration:
+   save ns config</fixtext><fix id="F-93801r1318386_fix" /><check system="C-93896r1318385_chk"><check-content-ref href="Citrix_NetScaler_NDM_STIG_STIG.xml" name="M" /><check-content>Verify the NetScaler appliance secures management access by prohibiting insecure protocols and enforcing strong TLS and SSH encryption for authentication.
+
+Method 1: GUI Verification
+1. Log in to the NetScaler GUI.
+2. Verify Management Access Controls:
+   a. Navigate to System &gt;&gt; Network &gt;&gt; IPs &gt;&gt; IPv4s.
+   b. Select the NetScaler IP (NSIP) and select "Edit".
+   c. Verify the "Secure Access Only" checkbox is selected (this disables HTTP, Telnet, and FTP).
+3. Verify TLS Protocols for Management Services:
+   a. Navigate to Traffic Management &gt;&gt; SSL &gt;&gt; Services &gt;&gt; Internal Services.
+   b. Edit the "nshttps-127.0.0.1-443" service and note the bound "SSL Profile" name.
+   c. Navigate to System &gt;&gt; Profiles &gt;&gt; SSL Profile.
+   d. Select the bound profile and select "Edit".
+   e. Verify the checkboxes for SSLv3, TLSv1.0, and TLSv1.1 are cleared, and TLSv1.2 or TLSv1.3 is checked.
+
+Method 2: CLI Verification
+1. Log in to the NetScaler CLI.
+2. Verify Management Access Controls:
+   a. Run the following command:
+      show ns ip &lt;NSIP_Address&gt;
+   b. Review the output for the NSIP and verify the "Restrict access" parameter is set to "ENABLED".
+3. Verify TLS Protocols for Management Services:
+   a. Run the following command to identify the active SSL profile:
+      show ssl service nshttps-127.0.0.1-443
+   b. Run the following command to view the profile details:
+      show ssl profile &lt;profile_name&gt;
+   c. Verify the output lists "SSLv3", "TLSv1.0", and "TLSv1.1" as "DISABLED".
+
+If Management Access is not restricted to secure protocols, or if the management SSL profile has insecure protocols enabled, this is a finding.</check-content></check></Rule></Group><Group id="V-289207"><title>SRG-APP-000378-NDM-000302</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-289207r1318390_rule" weight="10.0" severity="medium"><version>CTNS-ND-000590</version><title>The NetScaler appliance must prohibit installation of software without explicit privileged status.</title><description>&lt;VulnDiscussion&gt;Allowing anyone to install software without explicit privileges, creates the risk that untested or potentially malicious software will be installed on the system. This requirement applies to code changes and upgrades for all network devices.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Citrix NetScaler NDM STIG</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Citrix NetScaler NDM STIG</dc:subject><dc:identifier>5780</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-003980</ident><fixtext fixref="F-93802r1318389_fix">Configure Role-Based Access Control (RBAC) to prohibit the installation of software without explicit privileged status.
+
+Method 1: GUI Configuration
+1. Log in to the NetScaler GUI.
+2. Navigate to System &gt;&gt; User Administration &gt;&gt; Groups.
+3. Select a nonprivileged group, select "Edit", and ensure it is bound only to a restrictive command policy (e.g., "readonly") that does not grant access to system-level commands.
+4. Save the running configuration.
+
+Method 2: CLI Configuration
+1. Log in to the NetScaler CLI.
+2. Run the following command to bind a read-only policy to the nonprivileged group:
+   bind system group &lt;group_name&gt; -policyName readonly -priority &lt;unique_number&gt;
+3. Run the following command to save the configuration:
+   save ns config</fixtext><fix id="F-93802r1318389_fix" /><check system="C-93897r1318388_chk"><check-content-ref href="Citrix_NetScaler_NDM_STIG_STIG.xml" name="M" /><check-content>Verify the NetScaler appliance prohibits the installation of software without explicit privileged status.
+
+Method 1: GUI Verification
+1. Log in to the NetScaler GUI as a nonprivileged administrative user.
+2. Navigate to System &gt;&gt; System Upgrade.
+3. Verify the interface and its functions are inaccessible.
+
+Method 2: CLI Verification
+1. Log in to the NetScaler CLI with a nonprivileged administrative account.
+2. Run the following command to attempt to execute the primary installation script:
+   installns
+3. Verify the command is rejected with an "ERROR: Not authorized to execute this command" message.
+4. Run the following command to attempt to access the underlying shell:
+   shell
+5. Verify the command is rejected with an "ERROR: Not authorized to execute this command" message.
+
+If a nonprivileged user can access software upgrade functions, this is a finding.</check-content></check></Rule></Group><Group id="V-289208"><title>SRG-APP-000080-NDM-000220</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-289208r1318393_rule" weight="10.0" severity="medium"><version>CTNS-ND-000140</version><title>The NetScaler appliance must protect against an individual (or process acting on behalf of an individual) falsely denying having performed organization-defined actions to be covered by nonrepudiation.</title><description>&lt;VulnDiscussion&gt;This requirement supports nonrepudiation of actions taken by an administrator and is required to maintain the integrity of the configuration management process. All configuration changes to the network device are logged, and administrators authenticate with two-factor authentication before gaining administrative access. Together, these processes will ensure the administrators can be held accountable for the configuration changes they implement.
+
+To meet this requirement, the network device must log administrator access and activity.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Citrix NetScaler NDM STIG</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Citrix NetScaler NDM STIG</dc:subject><dc:identifier>5780</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000166</ident><fixtext fixref="F-93803r1318392_fix">Configure the NetScaler appliance to protect against nonrepudiation by enforcing multifactor authentication for administrative access and generating attributable audit records for all administrative actions.
+
+Method 1: GUI Configuration
+1. Log in to the NetScaler GUI.
+2. Navigate to Security &gt;&gt; AAA - Application Traffic &gt;&gt; Virtual Servers. 
+3. Select the administrative AAA Virtual Server and use the nFactor Visualizer to chain at least two distinct authentication factors (Follow the detailed external authentication procedure in CTNS-ND-000680).
+4. Navigate to System &gt;&gt; Auditing &gt;&gt; Syslog &gt;&gt; Servers. 
+5. Select the active syslog server and select "Edit". 
+6. Verify "INFORMATIONAL" and "NOTICE" are checked under Custom Log Levels. 
+7. Select "OK".
+8. Save the configuration.
+
+Method 2: CLI Configuration
+1. Log in to the NetScaler CLI.
+2. Create and bind an nFactor flow requiring at least two authentication mechanisms to the administrative AAA Virtual Server (Follow the detailed external authentication procedure in CTNS-ND-000680).
+3. Run the following command to update the syslog action to capture administrative commands (replace &lt;action_name&gt; with the appropriate syslog action name):
+   set audit syslogAction &lt;action_name&gt; -logLevel EMERGENCY ALERT CRITICAL ERROR WARNING NOTICE INFORMATIONAL
+4. Run the following command to save the configuration:
+   save ns config</fixtext><fix id="F-93803r1318392_fix" /><check system="C-93898r1318391_chk"><check-content-ref href="Citrix_NetScaler_NDM_STIG_STIG.xml" name="M" /><check-content>Verify the NetScaler appliance protects against nonrepudiation by enforcing multifactor authentication (MFA) for administrators and by auditing all administrative actions.
+
+Method 1: GUI Verification
+1. Log in to the NetScaler GUI.
+2. Navigate to Security &gt;&gt; AAA - Application Traffic &gt;&gt; Virtual Servers.
+3. Select the administrative AAA Virtual Server and select "Edit".
+4. Select "nFactor Visualizer". 
+5. Verify the visual flow contains at least two distinct authentication factors.
+6. Navigate to System &gt;&gt; Auditing &gt;&gt; Syslog &gt;&gt; Servers.
+7. Select the active syslog server and select "Edit". 
+8. Verify the "Logging Level" includes "INFORMATIONAL" and "NOTICE".
+
+Method 2: CLI Verification
+1. Log in to the NetScaler CLI.
+2. Run the following command to verify MFA for administrators:
+   show authentication vserver &lt;aaa_vserver_name&gt;
+3. Verify the bound policies create an nFactor flow requiring at least two factors (chained via the "NextFactor name" parameter).
+4. Run the following command to verify command auditing:
+   show audit syslogAction
+5. Verify the "Loglevel" parameter for the active server includes "INFORMATIONAL" and "NOTICE".
+
+If administrative MFA is not enforced or if administrative command execution is not configured to be audited, this is a finding.</check-content></check></Rule></Group><Group id="V-289209"><title>SRG-APP-000121-NDM-000238</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-289209r1318396_rule" weight="10.0" severity="medium"><version>CTNS-ND-000270</version><title>The NetScaler appliance must protect audit tools from unauthorized access.</title><description>&lt;VulnDiscussion&gt;Protecting audit data also includes identifying and protecting the tools used to view and manipulate log data. Therefore, protecting audit tools is necessary to prevent unauthorized operation on audit data.
+
+Network devices providing tools to interface with audit data will leverage user permissions and roles identifying the user accessing the tools and the corresponding rights the user enjoys to make access decisions regarding the access to audit tools.
+
+Audit tools include, but are not limited to, vendor-provided and open source audit tools needed to successfully view and manipulate audit information system activity and records. Audit tools include custom queries and report generators.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Citrix NetScaler NDM STIG</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Citrix NetScaler NDM STIG</dc:subject><dc:identifier>5780</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-001493</ident><fixtext fixref="F-93804r1318395_fix">Configure the NetScaler appliance to protect audit tools from unauthorized access using RBAC.
+
+Method 1: GUI Configuration
+1. Log in to the NetScaler GUI.
+2. Navigate to System &gt;&gt; User Administration &gt;&gt; Groups and select "Add".
+3. Create a system group for delegated administrators.
+4. Bind a restrictive, predefined command policy (e.g., "readonly") or a custom-created policy that denies access to the audit command namespace.
+5. Select "Create".
+6. Save the running configuration.
+
+Method 2: CLI Configuration
+1. Log in to the NetScaler CLI.
+2. Run the following command to create a restrictive command policy that denies access to audit commands:
+   add system cmdPolicy &lt;policy_name&gt; DENY "^show (audit|nslog).*"
+3. Run the following command to create a system group for delegated administrators:
+   add system group &lt;group_name&gt;
+4. Run the following command to bind the restrictive command policy to the group:
+   bind system group &lt;group_name&gt; -policyName &lt;policy_name&gt; 100
+5. Run the following command to save the configuration:
+   save ns config</fixtext><fix id="F-93804r1318395_fix" /><check system="C-93899r1318394_chk"><check-content-ref href="Citrix_NetScaler_NDM_STIG_STIG.xml" name="M" /><check-content>Verify the NetScaler appliance protects audit tools from unauthorized access by enforcing Role-Based Access Control (RBAC).
+
+Method 1: GUI Verification
+1. Log in to the NetScaler GUI.
+2. Navigate to System &gt;&gt; User Administration &gt;&gt; Groups.
+3. Select a nonprivileged administrative group and select "Edit".
+4. Verify the group is not bound to the "superuser" or "sysadmin" command policies.
+5. If a custom policy is bound, verify it does not grant access to the "show audit" command namespace.
+
+Method 2: CLI Verification
+1. Log in to the NetScaler CLI with a nonprivileged administrative account.
+2. Run the following command:
+   show audit messages
+3. Verify the command is rejected with an "ERROR: Not authorized to execute this command" message.
+
+If nonprivileged users can access audit tools, this is a finding.</check-content></check></Rule></Group><Group id="V-289210"><title>SRG-APP-000374-NDM-000299</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-289210r1318399_rule" weight="10.0" severity="medium"><version>CTNS-ND-000570</version><title>The NetScaler appliance must record time stamps for audit records that can be mapped to Coordinated Universal Time (UTC) or Greenwich Mean Time (GMT).</title><description>&lt;VulnDiscussion&gt;If time stamps are not consistently applied and there is no common time reference, it is difficult to perform forensic analysis.
+
+Time stamps generated by the application include date and time. Time is commonly expressed in Coordinated Universal Time UTC, a modern continuation of GMT, or local time with an offset from UTC.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Citrix NetScaler NDM STIG</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Citrix NetScaler NDM STIG</dc:subject><dc:identifier>5780</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-001890</ident><fixtext fixref="F-93805r1318398_fix">Configure the NetScaler appliance to record timestamps for audit records mapped to GMT/UTC on all active syslog actions.
+
+Method 1: GUI Configuration
+1. Log in to the NetScaler GUI.
+2. Navigate to System &gt;&gt; Auditing &gt;&gt; Syslog and select the "Servers" tab.
+3. Select the target syslog server and select "Edit".
+4. From the "Time Zone" drop-down menu, select "GMT".
+5. Select "OK".
+6. Save the running configuration.
+
+Method 2: CLI Configuration
+1. Log in to the NetScaler CLI.
+2. Run the following command for each active syslog action:
+   set audit syslogAction &lt;Action_Name&gt; -timeZone GMT_TIME
+3. Run the following command to save the configuration:
+   save ns config</fixtext><fix id="F-93805r1318398_fix" /><check system="C-93900r1318397_chk"><check-content-ref href="Citrix_NetScaler_NDM_STIG_STIG.xml" name="M" /><check-content>Verify the NetScaler appliance records timestamps for audit records that can be mapped to UTC or GMT.
+
+Method 1: GUI Verification
+1. Log in to the NetScaler GUI.
+2. Navigate to System &gt;&gt; Auditing &gt;&gt; Syslog and select the "Servers" tab.
+3. For each active syslog server, select it and then select "Edit".
+4. Verify the "Time Zone" drop-down menu is set to "GMT".
+
+Method 2: CLI Verification
+1. Log in to the NetScaler CLI.
+2. Run the following command for each active syslog action:
+   show audit syslogAction &lt;Action_Name&gt;
+3. Verify the "Time Zone" parameter is set to "GMT_TIME".
+
+If the time zone on any active syslog action is not set to "GMT_TIME", this is a finding.</check-content></check></Rule></Group><Group id="V-289212"><title>SRG-APP-000190-NDM-000267</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-289212r1318405_rule" weight="10.0" severity="high"><version>CTNS-ND-000450</version><title>The NetScaler appliance must terminate all network connections associated with a device management session at the end of the session, or the session must be terminated after five minutes of inactivity except to fulfill documented and validated mission requirements.</title><description>&lt;VulnDiscussion&gt;Terminating an idle session within a short time period reduces the window of opportunity for unauthorized personnel to take control of a management session enabled on the console or console port that has been left unattended. In addition, quickly terminating an idle session will also free up resources committed by the managed network element. 
+
+Terminating network connections associated with communications sessions includes, for example, de-allocating associated TCP/IP address/port pairs at the operating system level, or de-allocating networking assignments at the application level if multiple application sessions are using a single, operating system-level network connection. This does not mean that the device terminates all sessions or network access; it only ends the inactive session and releases the resources associated with that session.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Citrix NetScaler NDM STIG</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Citrix NetScaler NDM STIG</dc:subject><dc:identifier>5780</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-001133</ident><fixtext fixref="F-93807r1318404_fix">Configure the NetScaler appliance to terminate administrative sessions after five minutes (300 seconds) of inactivity.
+
+Method 1: GUI Configuration
+1. Log in to the NetScaler GUI.
+2. Navigate to System &gt;&gt; Settings and select "Change Global System Settings".
+3. In the "Timeout (secs)" field, enter "300" and select "OK".
+4. Navigate to System &gt;&gt; User Administration &gt;&gt; Users.
+5. For each standard administrative user, select the user, select "Edit", and clear the "Idle Session Timeout (secs)" field to inherit the global setting. Select "OK".
+6. Save the running configuration.
+
+Method 2: CLI Configuration
+1. Log in to the NetScaler CLI.
+2. Run the following command to set the global timeout:
+   set system parameter -timeout 300
+3. For any standard user with a noncompliant timeout, run the following command to reset their override:
+   unset system user &lt;username&gt; -timeout
+4. Run the following command to save the configuration:
+   save ns config</fixtext><fix id="F-93807r1318404_fix" /><check system="C-93902r1318403_chk"><check-content-ref href="Citrix_NetScaler_NDM_STIG_STIG.xml" name="M" /><check-content>Verify the NetScaler appliance terminates administrative sessions after five minutes (300 seconds) of inactivity.
+
+Note: The local superuser account (nsroot) is exempt from this parameter. This check must be performed on nonexempt administrative accounts.
+
+Method 1: GUI Verification
+1. Log in to the NetScaler GUI.
+2. Navigate to System &gt;&gt; Settings and select "Change Global System Settings".
+3. Verify "Timeout (secs)" is set to "300" or less.
+4. Navigate to System &gt;&gt; User Administration &gt;&gt; Users.
+5. For each standard administrative user, select the user and select "Edit".
+6. Verify "Idle Session Timeout (secs)" is either blank (to inherit the global setting) or is explicitly set to "300" or less.
+
+Method 2: CLI Verification
+1. Log in to the NetScaler CLI.
+2. Run the following command to verify the global setting:
+   show system parameter
+3. Verify the "Timeout" parameter is set to 300 or less.
+4. For each standard administrative user, run the following command to verify per-user settings:
+   show system user &lt;username&gt;
+5. Verify the "Timeout" parameter is either blank (inherits global) or set to "300" or less.
+
+If the global timeout is greater than "300", or if any standard user has an overriding timeout greater than "300", this is a finding.</check-content></check></Rule></Group><Group id="V-289213"><title>SRG-APP-000116-NDM-000234</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-289213r1318586_rule" weight="10.0" severity="medium"><version>CTNS-ND-000240</version><title>The NetScaler appliance must use internal system clocks to generate time stamps for audit records.</title><description>&lt;VulnDiscussion&gt;To determine what is happening within the network infrastructure or to resolve and trace an attack, the network device must support the organization's capability to correlate the audit log data from multiple network devices to acquire a clear understanding of events. To correlate auditable events, time stamps are needed on all of the log records.
+
+If the internal clock is not used, the system may not be able to provide time stamps for log messages. Additionally, externally generated time stamps may not be accurate. Applications can use the capability of an operating system or purpose-built module for this purpose. (Note: The internal clock must be synchronized with authoritative time sources by other requirements.)&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Citrix NetScaler NDM STIG</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Citrix NetScaler NDM STIG</dc:subject><dc:identifier>5780</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000159</ident><fixtext fixref="F-93808r1318407_fix">Configure the NetScaler appliance to use an internal, authoritative time source.
+
+Method 1: GUI Configuration
+1. Log in to the NetScaler GUI.
+2. Navigate to System &gt;&gt; NTP Servers.
+3. Select any unapproved public NTP servers and select "Delete".
+4. Select "Add". 
+5. Enter the IP address or fully qualified domain name (FQDN) of an approved time source and select "Create".
+6. Set "Synchronization State" and select "OK".
+7. Save the running configuration.
+
+Method 2: CLI Configuration
+1. Log in to the NetScaler CLI.
+2. Run the following command to remove any unapproved NTP servers:
+   rm ntp server &lt;server_ip_or_fqdn&gt;
+3. Run the following command to add the approved time source:
+   add ntp server &lt;approved_server_ip&gt;
+4. Run the following command to save the configuration:
+   save ns config
+5. To force an immediate synchronization, run the following command:
+   enable ntp sync</fixtext><fix id="F-93808r1318407_fix" /><check system="C-93903r1318406_chk"><check-content-ref href="Citrix_NetScaler_NDM_STIG_STIG.xml" name="M" /><check-content>Verify the NetScaler appliance uses its internal system clock, synchronized with an authoritative time source, to generate timestamps for audit records.
+
+Method 1: GUI Verification
+1. Log in to the NetScaler GUI.
+2. Navigate to System &gt;&gt; NTP Servers.
+3. Verify that only organization-approved authoritative time servers are listed. Public internet Network Time Protocol (NTP) servers are a finding.
+
+Method 2: CLI Verification
+1. Log in to the NetScaler CLI.
+2. Run the following command to list configured NTP servers:
+   show ntp server
+3. Verify that only approved NTP servers are configured.
+4. Run the following command to check synchronization status:
+   show ntp status
+5. Verify the appliance is actively synchronized with an approved server.
+
+If the appliance is not configured to use an approved time source or if it is not synchronized, this is a finding.</check-content></check></Rule></Group><Group id="V-289214"><title>SRG-APP-000179-NDM-000265</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-289214r1318561_rule" weight="10.0" severity="high"><version>CTNS-ND-000440</version><title>The NetScaler appliance must use FIPS 140-3-approved cryptographic algorithms for administrative authentication, encryption, and key generation.</title><description>&lt;VulnDiscussion&gt;Unapproved mechanisms that are used for authentication to the cryptographic module are not validated and therefore cannot be relied upon to provide confidentiality or integrity, and DoW data may be compromised.
+
+Network devices using encryption are required to use FIPS-compliant mechanisms for authenticating to cryptographic modules.
+
+FIPS 140-3 is the current standard for validating that mechanisms used to access cryptographic modules use authentication that meets DoW requirements. However, authentication algorithms must configure security processes to use only FIPS-approved and NIST-recommended authentication algorithms.
+
+Satisfies: SRG-APP-000179-NDM-000265, SRG-APP-000224-NDM-000270, SRG-APP-000026-NDM-000208&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Citrix NetScaler NDM STIG</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Citrix NetScaler NDM STIG</dc:subject><dc:identifier>5780</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-000803</ident><ident system="http://cyber.mil/cci">CCI-001188</ident><ident system="http://cyber.mil/cci">CCI-000018</ident><fixtext fixref="F-93809r1318410_fix">Configure the NetScaler appliance to use FIPS 140-3-approved algorithms for authentication and cryptographic storage.
+
+Method 1: CLI Configuration (Dedicated FIPS Appliances with Internal FIPS Module)
+WARNING: THIS IS A DESTRUCTIVE ACTION. Initializing the FIPS HSM will permanently erase all existing cryptographic keys and certificates. Do not proceed if the appliance is already in FIPS mode or has active production traffic.
+Note: This method applies only to dedicated FIPS hardware or virtual appliances.
+1. Log in to the NetScaler CLI.
+2. Verify the current FIPS status before executing any commands:
+   show system fipsStatus
+3. If the output confirms "System is operating in FIPS mode," STOP. Do not proceed with the remaining steps.
+4. If the system is not in FIPS mode, run the following command to initialize the FIPS module (this requires setting new FIPS security officer and user passwords; for a new appliance, default passwords may be required):
+   set ssl fips -initHSM Level-2 &lt;soPassword&gt; &lt;oldSoPassword&gt; &lt;userPassword&gt;
+5. Follow the on-screen prompts to initialize the module.
+6. Run the following command to save the configuration:
+   save ns config
+7. Run the following command to reboot the appliance:
+   reboot
+
+Method 2: GUI Configuration (Standard Appliances with External HSM)
+Note: This method applies only to standard appliances integrating with an external HSM. This is a nondestructive configuration.
+1. Log in to the NetScaler GUI.
+2. Navigate to Traffic Management &gt;&gt; SSL &gt;&gt; HSM.
+3. Select "Add" to install an HSM key.
+4. Populate the fields to connect the NetScaler to the organization's approved, external FIPS-compliant HSM.
+5. Select "Install".
+6. Save the running configuration.</fixtext><fix id="F-93809r1318410_fix" /><check system="C-93904r1318409_chk"><check-content-ref href="Citrix_NetScaler_NDM_STIG_STIG.xml" name="M" /><check-content>Verify the NetScaler appliance uses FIPS 140-3-approved algorithms for cryptography and protected storage. This is verified based on the deployment model.
+
+Method 1: CLI Verification (Dedicated FIPS Appliances with Internal HSM)
+1. Log in to the NetScaler CLI.
+2. Run the following command:
+   show system fipsStatus
+3. Verify the output displays "FipsStatus: System is operating in FIPS mode".
+   (Note: On a FIPS-initialized appliance, the internal hardware cryptographic module is used for all internal authentication and key management by default.)
+
+Method 2: GUI Verification (Standard Appliances with External HSM)
+1. Log in to the NetScaler GUI.
+2. Navigate to Traffic Management &gt;&gt; SSL &gt;&gt; HSM.
+3. Verify the appliance is configured to use a supported, FIPS-compliant external Hardware Security Module (e.g., Thales Luna, Azure Key Vault).
+4. Verify the required HSM Keys are populated and show as active.
+
+If the NetScaler is not a dedicated FIPS appliance operating in FIPS mode, and is not configured to use an approved external FIPS-compliant HSM, this is a finding.</check-content></check></Rule></Group><Group id="V-289215"><title>SRG-APP-000457-NDM-000352</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-289215r1318414_rule" weight="10.0" severity="medium"><version>CTNS-ND-000650</version><title>The network device must install security-relevant software updates within the time period directed by an authoritative source (e.g., IAVM, CTOs, DTMs, and STIGs).</title><description>&lt;VulnDiscussion&gt;Security flaws with firmware are discovered daily. Vendors are constantly updating and patching their products to address newly discovered security vulnerabilities. Organizations (including any contractor to the organization) are required to promptly install security-relevant firmware updates. Flaws discovered during security assessments, continuous monitoring, incident response activities, or information system error handling must also be addressed expeditiously.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Citrix NetScaler NDM STIG</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Citrix NetScaler NDM STIG</dc:subject><dc:identifier>5780</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-002605</ident><fixtext fixref="F-93810r1318413_fix">Install all security-relevant software updates within the organizationally directed timeframe.
+
+Method 1: GUI Configuration
+1. Monitor Citrix Security Bulletins and DoW IAVM alerts for vulnerabilities.
+2. Download the approved firmware build from the official Citrix downloads portal.
+3. Verify the integrity of the downloaded firmware package (e.g., via SHA-256 hash).
+4. Log in to the NetScaler GUI.
+5. Navigate to System &gt;&gt; System Upgrade to upload and install the new firmware build.
+
+Method 2: CLI Configuration
+1. Download the approved firmware build package (.tgz).
+2. Transfer the .tgz package to the "/var/nsinstall/" directory on the appliance using an SCP client.
+3. Log in to the NetScaler CLI.
+4. Run the following command to create a full backup of the system configuration:
+   create system backup &lt;backup_name&gt; -level FULL
+5. Run the following command to initiate the installation:
+   installns
+6. Follow the on-screen prompts to complete the upgrade.
+7. When prompted, reboot the appliance.</fixtext><fix id="F-93810r1318413_fix" /><check system="C-93905r1318412_chk"><check-content-ref href="Citrix_NetScaler_NDM_STIG_STIG.xml" name="M" /><check-content>Verify the NetScaler appliance is running a software version that is compliant with all current IAVMs, CTOs, and vendor security bulletins.
+
+Method 1: GUI Verification
+1. Log in to the NetScaler GUI.
+2. Select the user profile icon in the top-right corner and note the "Release" number.
+3. Cross reference the running version with the latest Citrix Security Bulletins and DoW IAVM alerts to ensure it is an approved, patched version.
+
+Method 2: CLI Verification
+1. Log in to the NetScaler CLI.
+2. Run the following command:
+   show ns version
+3. Note the release and build number from the output and compare against approved versions.
+
+If the NetScaler is running a firmware version with known, unpatched vulnerabilities that have exceeded the mandated patching timeline, this is a finding.</check-content></check></Rule></Group><Group id="V-289216"><title>SRG-APP-000910-NDM-000300</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-289216r1318417_rule" weight="10.0" severity="medium"><version>CTNS-ND-000790</version><title>The NetScaler appliance must be configured to include only approved trust anchors in trust stores or certificate stores managed by the organization.</title><description>&lt;VulnDiscussion&gt;Public key infrastructure (PKI) certificates are certificates with visibility external to organizational systems and certificates related to the internal operations of systems, such as application-specific time services. In cryptographic systems with a hierarchical structure, a trust anchor is an authoritative source (i.e., a certificate authority) for which trust is assumed and not derived. A root certificate for a PKI system is an example of a trust anchor. A trust store or certificate store maintains a list of trusted root certificates.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Citrix NetScaler NDM STIG</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Citrix NetScaler NDM STIG</dc:subject><dc:identifier>5780</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-004909</ident><fixtext fixref="F-93811r1318416_fix">Configure the NetScaler appliance to include only approved trust anchors in the CA certificate trust store by removing untrusted certificates.
+
+Method 1: GUI Configuration
+1. Log in to the NetScaler GUI.
+2. Navigate to Traffic Management &gt;&gt; SSL &gt;&gt; Certificates &gt;&gt; CA Certificates.
+3. Select an untrusted certificate and, from the "Action" drop-down menu, select "Show Bindings".
+4. Navigate to each location shown in the bindings list and unbind the certificate.
+5. Return to the CA Certificates page once the certificate is no longer bound to any object.
+6. Select the untrusted certificate and select "Delete".
+7. Repeat Steps 3 through 6 for each nonapproved CA certificate until only approved DoW CA certificates remain.
+8. Save the running configuration.
+
+Method 2: CLI Configuration
+1. Log in to the NetScaler CLI.
+2. Run the following command for an untrusted CA certificate to identify its bindings:
+   show ssl certKey &lt;certkey_name&gt; -showBindings
+3. Run the appropriate unbind command for each binding shown in the output (e.g., unbind ssl vserver &lt;vserver_name&gt; -certkeyName &lt;certkey_name&gt;).
+4. Run the following command to delete the certificate once all bindings are removed:
+   rm ssl certKey &lt;certkey_name&gt;
+5. Repeat Steps 2 through 4 for each nonapproved CA certificate.
+6. Run the following command to save the configuration:
+   save ns config</fixtext><fix id="F-93811r1318416_fix" /><check system="C-93906r1318415_chk"><check-content-ref href="Citrix_NetScaler_NDM_STIG_STIG.xml" name="M" /><check-content>Verify the NetScaler appliance's certificate authority (CA) trust store includes only approved DoW trust anchors.
+
+Method 1: GUI Verification
+1. Log in to the NetScaler GUI.
+2. Navigate to Traffic Management &gt;&gt; SSL &gt;&gt; Certificates &gt;&gt; CA Certificates.
+3. Review the list of all installed CA certificates.
+4. Verify the list contains only DoW-approved Root and Intermediate CA certificates.
+
+Method 2: CLI Verification
+1. Log in to the NetScaler CLI.
+2. Run the following command:
+   show ssl certKey
+3. Review the output and verify that it only contains the names of approved DoW CA certificates.
+
+If any non-DoW or untrusted CA certificates are present, this is a finding.</check-content></check></Rule></Group><Group id="V-289224"><title>SRG-APP-000395-NDM-000347</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-289224r1318571_rule" weight="10.0" severity="medium"><version>CTNS-ND-000610</version><title>The NetScaler appliance must authenticate Network Time Protocol (NTP) sources using authentication that is cryptographically based.</title><description>&lt;VulnDiscussion&gt;If Network Time Protocol is not authenticated, an attacker can introduce a rogue NTP server. This rogue server can then be used to send incorrect time information to network devices, which will make log timestamps inaccurate and affect scheduled actions. NTP authentication is used to prevent this tampering by authenticating the time source.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Citrix NetScaler NDM STIG</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Citrix NetScaler NDM STIG</dc:subject><dc:identifier>5780</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-001967</ident><fixtext fixref="F-93819r1318570_fix">Configure the NetScaler appliance to authenticate NTP sources using cryptographic authentication.
+
+Note: The NTP source must be configured with the identical Key ID and secret. In a High Availability (HA) configuration, this procedure is performed on the primary appliance and is synchronized to the secondary appliance.
+
+CLI Only Method:
+1. Log in to the NetScaler CLI.
+2. Run the following command to access the underlying FreeBSD shell:
+   shell
+3. Run the following commands to create the persistent keys file and apply the cryptographic key:
+   cat &gt; /nsconfig/ntp.keys &lt;&lt; EOF
+   &lt;key_id&gt; SHA256 &lt;strong_secret_key&gt;
+   EOF
+4. Run the following command to set the correct restrictive permissions on the keys file:
+   chmod 0600 /nsconfig/ntp.keys
+5. Enter the exit command to return to the NetScaler CLI prompt:
+   exit
+6. Run the following command to configure the existing NTP server with the assigned Key ID (use the "add ntp server" command if creating a new server):
+   set ntp server &lt;ntp_server_ip&gt; -key &lt;key_id&gt;
+7. Run the following command to enable NTP synchronization:
+   enable ntp sync
+8. Run the following command to save the configuration:
+   save ns config</fixtext><fix id="F-93819r1318570_fix" /><check system="C-93914r1318569_chk"><check-content-ref href="Citrix_NetScaler_NDM_STIG_STIG.xml" name="M" /><check-content>Verify the NetScaler appliance authenticates NTP sources using authentication that is cryptographically based.
+
+CLI Only Method:
+1. Log in to the NetScaler CLI.
+2. Run the following command to view the configured NTP servers and verify a Key ID is assigned:
+   show ntp server
+3. Run the following command to verify the synchronization status of the appliance:
+   show ntp status
+4. Run the following command to access the underlying FreeBSD shell:
+   shell
+5. Run the following command to verify the existence and permissions of the NTP keys file:
+   ls -la /nsconfig/ntp.keys
+6. Verify the file exists and the permissions are set to 0600 (the output must display "-rw-------").
+7. Run the following command to view the contents of the keys file and verify the cryptographic hash (e.g., SHA256) for the assigned Key ID:
+   cat /nsconfig/ntp.keys
+8. Run the following command to verify the NTP peer associations and authentication status:
+   ntpq -c associations
+9. Verify the output indicates "auth ok" for the NTP peer.
+10. Enter the exit command to return to the NetScaler CLI prompt:
+    exit
+
+If any of the following conditions are true, this is a finding:
+- No NTP server is configured, or the configured server does not have a Key ID assigned.
+- The ntp.keys file does not exist in /nsconfig/ntp.keys.
+- The ntp.keys file is not set to permissions 0600 (i.e., does not display as "-rw-------").
+- The keys file does not contain a SHA256 entry for the key ID shown in the "show ntp server" output.
+- The "ntpq -c associations" command does not show "auth ok" for the NTP peer.
+- The appliance is not synchronized to the NTP source after sufficient time has passed.</check-content></check></Rule></Group><Group id="V-290253"><title>SRG-APP-000131-NDM-000243</title><description>&lt;GroupDescription&gt;&lt;/GroupDescription&gt;</description><Rule id="SV-290253r1318595_rule" weight="10.0" severity="medium"><version>CTNS-ND-000820</version><title>Before installing or upgrading NetScaler firmware, the integrity of the firmware package must be manually verified using a cryptographic hash.</title><description>&lt;VulnDiscussion&gt;The hash verification process must be performed using an approved hashing algorithm (e.g., SHA-256) to ensure the firmware package has not been altered, tampered with, or corrupted during transfer. If the computed hash does not exactly match the official vendor-provided hash, the installation or upgrade must not proceed, and the discrepancy must be investigated and resolved prior to deployment. Failure to verify the cryptographic hash of NetScaler firmware packages exposes the system to potential compromise. A malicious actor could modify the package to include backdoors, vulnerabilities, or unauthorized code. Manually verifying the vendor-provided hash ensures the authenticity and integrity of the package before installation, protecting against supply chain attacks and unauthorized modifications.
+
+Verifying the cryptographic hash of firmware packages prior to installation validates that the software has not been tampered with and was provided by the trusted vendor. This control protects against supply-chain attacks and unauthorized modifications that could introduce backdoors or vulnerabilities.&lt;/VulnDiscussion&gt;&lt;FalsePositives&gt;&lt;/FalsePositives&gt;&lt;FalseNegatives&gt;&lt;/FalseNegatives&gt;&lt;Documentable&gt;false&lt;/Documentable&gt;&lt;Mitigations&gt;&lt;/Mitigations&gt;&lt;SeverityOverrideGuidance&gt;&lt;/SeverityOverrideGuidance&gt;&lt;PotentialImpacts&gt;&lt;/PotentialImpacts&gt;&lt;ThirdPartyTools&gt;&lt;/ThirdPartyTools&gt;&lt;MitigationControl&gt;&lt;/MitigationControl&gt;&lt;Responsibility&gt;&lt;/Responsibility&gt;&lt;IAControls&gt;&lt;/IAControls&gt;</description><reference><dc:title>DPMS Target Citrix NetScaler NDM STIG</dc:title><dc:publisher>DISA</dc:publisher><dc:type>DPMS Target</dc:type><dc:subject>Citrix NetScaler NDM STIG</dc:subject><dc:identifier>5780</dc:identifier></reference><ident system="http://cyber.mil/cci">CCI-003992</ident><fixtext fixref="F-95001r1318594_fix">Obtain the official cryptographic hash for the NetScaler firmware package and compare it prior to installation.
+
+Compute the hash value of the local firmware package using an approved tool.
+
+Compare the computed hash against the vendor-provided hash.
+
+If values match, proceed with installation. 
+
+If values do not match, redownload and reverify. 
+
+Document the verification process.</fixtext><fix id="F-95001r1318594_fix" /><check system="C-95096r1318591_chk"><check-content-ref href="Citrix_NetScaler_NDM_STIG_STIG.xml" name="M" /><check-content>Verify that the organization obtains the official cryptographic hash for the NetScaler firmware package from the Citrix-provided source and compares it prior to installation. 
+
+Compute the hash value of the firmware package using an approved tool. 
+
+Compare the computed hash against the official vendor-provided hash. 
+
+If hashes do not match or no evidence of verification exists, this is a finding.</check-content></check></Rule></Group></Benchmark>

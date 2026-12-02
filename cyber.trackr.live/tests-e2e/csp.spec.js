@@ -96,12 +96,15 @@ test('plan wizard: DOCX download runs under the CSP', async ({ page }) => {
 test('the site refuses to be framed', async ({ page }) => {
     await page.goto('/robots.txt');
     const target = new URL('/', page.url()).href;
+    const blocked = page.waitForEvent('requestfailed', (r) => r.url() === target);
     await page.setContent(`<iframe id="f" src="${target}"></iframe>`);
-    await page.waitForTimeout(2000);
+    // Blocked by frame-ancestors / X-Frame-Options, the frame's navigation
+    // fails with ERR_BLOCKED_BY_RESPONSE. Assert on that rather than on the
+    // error page's URL: older Chromium committed chrome-error://chromewebdata/,
+    // Chromium 158 reports an empty URL. Unblocked, the frame would be
+    // http://127.0.0.1:8123/ with title "Cyber Trackr!".
+    expect((await blocked).failure().errorText).toBe('net::ERR_BLOCKED_BY_RESPONSE');
     const frame = await (await page.locator('#f').elementHandle()).contentFrame();
-    // Blocked by frame-ancestors / X-Frame-Options, Chromium shows its error
-    // page instead of the app (unblocked, this is http://127.0.0.1:8123/ with
-    // title "Cyber Trackr!").
-    expect(frame.url()).toMatch(/^chrome-error:/);
+    expect(frame.url()).not.toBe(target);
     expect(await frame.title()).not.toContain('Cyber Trackr');
 });
