@@ -92,3 +92,4 @@
 # Local dev convenience router for `php -S` (not used in prod; Apache/.htaccess
 # handles routing there). Kept out of the repo so the dev serve helper doesn't ship.
 /cyber.trackr.live/router.php
+floorplan/
