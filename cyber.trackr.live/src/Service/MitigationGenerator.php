@@ -42,6 +42,9 @@ class MitigationGenerator
         private readonly string $pythonBin = '/usr/bin/python3',
         private readonly int $timeoutSeconds = 25,
         private readonly int $cacheTtlSeconds = 2592000, // 30 days; STIG vulns are static
+        // Passed to the helper as GEMINI_API_KEY_FILE, so the key can live
+        // outside the deployed tree (ship.sh mirrors bin/ with --delete).
+        private readonly string $apiKeyFile = '',
     ) {
     }
 
@@ -85,6 +88,39 @@ class MitigationGenerator
     }
 
     /**
+     * Ask the helper to check its SDK, API key and model (`--selftest`), using
+     * the same python, script and environment as real generations. Run by
+     * bin/deploy.sh through app:mitigation:selftest. Unlike generate(), the
+     * helper's stderr is returned, because this never reaches a web caller.
+     *
+     * @return array{ok: bool, message: string}
+     */
+    public function selfTest(): array
+    {
+        if (!$this->isEnabled()) {
+            return ['ok' => true, 'message' => 'disabled (MITIGATION_SCRIPT is empty or not a file)'];
+        }
+
+        $process = new Process([$this->pythonBin, $this->scriptPath, '--selftest'], null, $this->processEnv());
+        $process->setTimeout($this->timeoutSeconds);
+        try {
+            $process->run();
+        } catch (\Throwable $e) {
+            return ['ok' => false, 'message' => $e->getMessage()];
+        }
+
+        $out = trim($process->getOutput() . "\n" . $process->getErrorOutput());
+
+        return ['ok' => $process->isSuccessful(), 'message' => $out !== '' ? $out : 'exit code ' . $process->getExitCode()];
+    }
+
+    /** @return array<string,string>|null extra env for the helper; null inherits as-is */
+    private function processEnv(): ?array
+    {
+        return $this->apiKeyFile !== '' ? ['GEMINI_API_KEY_FILE' => $this->apiKeyFile] : null;
+    }
+
+    /**
      * Strict allowlist for every value that becomes a process argument. The
      * leading-dash rejection stops a value from being read as a CLI option even
      * though we never go through a shell.
@@ -120,7 +156,7 @@ class MitigationGenerator
      */
     protected function runProcess(array $cmd): ?string
     {
-        $process = new Process($cmd);
+        $process = new Process($cmd, null, $this->processEnv());
         $process->setTimeout($this->timeoutSeconds);
         try {
             $process->run();

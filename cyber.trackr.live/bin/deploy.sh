@@ -36,6 +36,10 @@
 #      this script's `cd "$(dirname "$0")/.."` above guarantees that.
 #      Easy to forget when deploying by hand; baked in here so it
 #      can't be skipped.
+#   7. app:mitigation:selftest checks the Gemini helper (SDK, key, model)
+#      through the same python / script / env the site uses. The site
+#      swallows helper errors, so this is where a broken helper shows
+#      up. Warn-only: a Gemini outage must not block a deploy.
 
 set -euo pipefail
 cd "$(dirname "$0")/.."
@@ -68,31 +72,36 @@ echo "  $(date -Iseconds)"
 echo "──────────────────────────────────────────"
 
 echo
-echo "[1/7] Rebuilding stig_toc.json + STIG digests + scap_toc.json + vulns_toc.json …"
+echo "[1/8] Rebuilding stig_toc.json + STIG digests + scap_toc.json + vulns_toc.json …"
 "$PHP" bin/console app:stig:rebuild
 
 echo
-echo "[2/7] Rebuilding companion-ZIP index for STIG pages …"
+echo "[2/8] Rebuilding companion-ZIP index for STIG pages …"
 "$PHP" bin/console app:companion-zip:rebuild-index
 
 echo
-echo "[3/7] Rebuilding bulk-download index (XML/ZIP presence + sizes) …"
+echo "[3/8] Rebuilding bulk-download index (XML/ZIP presence + sizes) …"
 "$PHP" bin/console app:bulk-download:rebuild-index
 
 echo
-echo "[4/7] Rebuilding the inverted search index (this takes a minute) …"
+echo "[4/8] Rebuilding the inverted search index (this takes a minute) …"
 "$PHP" bin/console app:search:rebuild --full
 
 echo
-echo "[5/7] Clearing the prod cache …"
+echo "[5/8] Clearing the prod cache …"
 "$PHP" bin/console cache:clear --env=prod
 
 echo
-echo "[6/7] Pinging IndexNow about recently-changed pages (best-effort) …"
+echo "[6/8] Pinging IndexNow about recently-changed pages (best-effort) …"
 "$PHP" bin/console app:indexnow:ping --recent --within=30 || true
 
 echo
-echo "[7/7] Resetting PHP-site permissions …"
+echo "[7/8] Checking the AI mitigation helper (SDK, API key, model) …"
+"$PHP" bin/console app:mitigation:selftest --env=prod \
+    || echo "[deploy] WARNING: mitigation statements will fail on the site until this is fixed." >&2
+
+echo
+echo "[8/8] Resetting PHP-site permissions …"
 ./bin/fix-perms.sh
 
 echo

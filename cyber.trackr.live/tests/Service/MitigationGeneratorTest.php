@@ -135,7 +135,60 @@ class MitigationGeneratorTest extends TestCase
         $gen->generate('App_Sec', '4', '8', 'V-3', '198.51.100.43'); // a fresh IP, but the site is at its cap
     }
 
-    private function generator(?string $scriptPath = null, int $perClient = 30, int $global = 200, string $interval = '1 hour'): TestableMitigationGenerator
+    public function testSelfTestReportsDisabledAsOk(): void
+    {
+        $result = $this->generator(scriptPath: '')->selfTest();
+
+        $this->assertTrue($result['ok']);
+        $this->assertStringContainsString('disabled', $result['message']);
+    }
+
+    public function testSelfTestPassesKeyFileAndReportsSuccess(): void
+    {
+        $gen = $this->shellGenerator(<<<'SH'
+            [ "$1" = "--selftest" ] || exit 9
+            echo "ok: key file $GEMINI_API_KEY_FILE"
+            SH, '/srv/keys/gemini');
+
+        $this->assertSame(['ok' => true, 'message' => 'ok: key file /srv/keys/gemini'], $gen->selfTest());
+    }
+
+    public function testSelfTestSurfacesHelperErrors(): void
+    {
+        // Unlike generate(), selfTest() returns stderr: deploy.sh needs the reason.
+        $gen = $this->shellGenerator(<<<'SH'
+            echo "Model 'gemini-4-hyrdogen' unavailable: 404 NOT_FOUND" >&2
+            exit 1
+            SH);
+
+        $result = $gen->selfTest();
+        $this->assertFalse($result['ok']);
+        $this->assertStringContainsString('404 NOT_FOUND', $result['message']);
+    }
+
+    /** A real (unstubbed) generator whose "python" is /bin/sh running $body. */
+    private function shellGenerator(string $body, string $apiKeyFile = ''): MitigationGenerator
+    {
+        $script = tempnam(sys_get_temp_dir(), 'mitgen_sh_') ?: '';
+        $this->tmpFiles[] = $script;
+        file_put_contents($script, $body . "\n");
+        $limiter = fn (string $id) => new RateLimiterFactory(
+            ['id' => $id, 'policy' => 'fixed_window', 'limit' => 1, 'interval' => '1 hour'],
+            new InMemoryStorage(),
+        );
+
+        return new MitigationGenerator(
+            new ArrayAdapter(),
+            $limiter('mitigation'),
+            $limiter('mitigation_global'),
+            $script,
+            '/bin/sh',
+            10,
+            apiKeyFile: $apiKeyFile,
+        );
+    }
+
+    private function generator(?string $scriptPath = null,int $perClient = 30, int $global = 200, string $interval = '1 hour'): TestableMitigationGenerator
     {
         if ($scriptPath === null) {
             $scriptPath = tempnam(sys_get_temp_dir(), 'mitgen_') ?: '';

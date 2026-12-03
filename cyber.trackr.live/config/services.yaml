@@ -33,3 +33,4 @@ services:
             $cache: '@cache.mitigation'
             $scriptPath: '%env(MITIGATION_SCRIPT)%'
             $pythonBin: '%env(MITIGATION_PYTHON)%'
+            $apiKeyFile: '%env(GEMINI_API_KEY_FILE)%'
