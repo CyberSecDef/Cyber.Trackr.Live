@@ -71,7 +71,7 @@ jobs:
       - name: Psalm Security Scan
         run: |
           set +e
-          psalm --no-cache --taint-analysis --php-version=8.4 --report=results.sarif --output-format=github
+          psalm --no-cache --taint-analysis --php-version=8.4 --report=results.sarif --output-format=compact
           rc=$?
           set -e
           if [ "$rc" -ne 0 ] && [ "$rc" -ne 2 ]; then
