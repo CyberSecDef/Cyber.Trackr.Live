@@ -15,6 +15,7 @@ on:
     branches: [ "master" ]
   schedule:
     - cron: '40 12 * * 3'
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -40,7 +41,10 @@ jobs:
         uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # v2
         with:
           php-version: '8.4'
-          tools: composer:v2, psalm
+          # Pinned: an unpinned `psalm` jumped 6.x -> 7.x in Nov 2026, crashed
+          # for weeks, then flooded code scanning with non-security issues.
+          # Bump deliberately.
+          tools: composer:v2, psalm:7.24.1
           coverage: none
           ini-values: memory_limit=512M
 
@@ -62,12 +66,30 @@ jobs:
       - name: Install Composer dependencies
         run: composer install --prefer-dist --no-progress --no-interaction
 
+      # Psalm exits 0 (clean) or 2 (issues found); anything else, or no
+      # report, is a crash and must fail the job instead of passing silently.
       - name: Psalm Security Scan
-        run: psalm --no-cache --taint-analysis --php-version=8.4 --report=results.sarif --output-format=github
-        continue-on-error: true
+        run: |
+          set +e
+          psalm --no-cache --taint-analysis --php-version=8.4 --report=results.sarif --output-format=compact
+          rc=$?
+          set -e
+          if [ "$rc" -ne 0 ] && [ "$rc" -ne 2 ]; then
+            echo "::error::Psalm exited $rc (crash), no scan was done"
+            exit "$rc"
+          fi
+          jq -e '.runs[0].results | type == "array"' results.sarif > /dev/null \
+            || { echo "::error::results.sarif is missing or malformed"; exit 1; }
+
+      # --taint-analysis also reports Psalm's ordinary type and code-quality
+      # issues. Upload only the taint (security) findings to code scanning.
+      - name: Keep only taint findings
+        run: |
+          jq '.runs[].results |= map(select(.ruleId | startswith("Tainted")))' results.sarif > taint.sarif
+          echo "Taint findings: $(jq '[.runs[].results[]] | length' taint.sarif) of $(jq '[.runs[].results[]] | length' results.sarif) total"
 
       - name: Upload Security Analysis results to GitHub
         uses: github/codeql-action/upload-sarif@9b3254085494b55a0f7c4c2b3d2d52cc712ce370 # v4
         with:
           # uses: steps ignore the job's working-directory, so qualify the path.
-          sarif_file: cyber.trackr.live/results.sarif
+          sarif_file: cyber.trackr.live/taint.sarif
