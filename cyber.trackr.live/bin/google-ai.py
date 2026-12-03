@@ -58,8 +58,10 @@ STIG_DIR = os.path.join(DATA_ROOT, "stig")
 XCCDF_NS = {"nist": "http://checklists.nist.gov/xccdf/1.1"}
 MODEL_NAME = os.environ.get("GEMINI_MODEL") or "gemini-4-hydrogen"
 MAX_CHARS = 5000
-# MitigationGenerator kills the process after 25 s; give up on the API first.
-HTTP_TIMEOUT_MS = 20000
+# MitigationGenerator kills the process after 45 s; give up on the API first,
+# leaving time for startup and XML parsing. Generations ran 14-19 s on
+# gemini-4-hydrogen in Dec 2026, too close to the old 20 s limit.
+HTTP_TIMEOUT_MS = 40000
 
 # Strict allowlist patterns for the untrusted CLI arguments.
 RE_STIG = re.compile(r"^[A-Za-z0-9 _.\-]{1,128}$")

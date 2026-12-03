@@ -40,7 +40,7 @@ class MitigationGenerator
         private readonly RateLimiterFactoryInterface $mitigationGlobalLimiter,
         private readonly string $scriptPath = '',
         private readonly string $pythonBin = '/usr/bin/python3',
-        private readonly int $timeoutSeconds = 25,
+        private readonly int $timeoutSeconds = 45, // > google-ai.py's 40 s HTTP timeout
         private readonly int $cacheTtlSeconds = 2592000, // 30 days; STIG vulns are static
         // Passed to the helper as GEMINI_API_KEY_FILE, so the key can live
         // outside the deployed tree (ship.sh mirrors bin/ with --delete).
